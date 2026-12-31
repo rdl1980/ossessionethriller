@@ -672,4 +672,16 @@ img.ot-cover-placeholder {
 }
 @media (max-width: 768px) {
   .ot-utilbar, .ot-header { padding: 9px 20px; }
-  .ot-na
+  .ot-header { flex-wrap: wrap; gap: 12px; }
+  .ot-header nav { order: 3; width: 100%; overflow-x: auto; }
+  .ot-nav { gap: 20px; white-space: nowrap; }
+  .ot-utilbar span:first-child ~ span { display: none; }
+  /* le griglie sono in stile inline: su telefono vanno in colonna */
+  [style*="grid-template-columns"] { grid-template-columns: 1fr !important; }
+  h1 { font-size: 42px !important; }
+  body > section, body > div:not(.ot-utilbar), article[style*="padding"], aside { padding-left: 20px !important; padding-right: 20px !important; }
+  .ot-footer-grid { grid-template-columns: 1fr; }
+  .ot-footer-mini, .ot-footer { padding: 20px; }
+}
+button.ot-chip:not(.active), button.ot-page-btn:not(.active) { background: transparent; }
+button.ot-page-btn { cursor: pointer; }

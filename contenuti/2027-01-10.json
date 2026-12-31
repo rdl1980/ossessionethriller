@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-10",
+  "tipo": "carosello",
+  "stato": "da_approvare",
+  "ia": true,
+  "caption": "Napoli, l'Alto Adige, un lago del Nord. Tre thriller italiani in cui il luogo pesa quanto l'assassino.\n\nChi manca in questa lista? Un titolo solo, nei commenti.\n\n#thriller #libri #leggere #bookstagramitalia #thrilleritaliano #donatocarrisi #mauriziodegiovanni",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "etichetta": "Thriller italiano",
+      "titolo": "Il buio parla anche italiano",
+      "testo": "Tre libri, tre luoghi. Scorri."
+    },
+    {
+      "libro": "il-metodo-del-coccodrillo",
+      "testo": "Un assassino paziente aspetta, colpisce e lascia fazzoletti bagnati di lacrime. Indaga Lojacono.",
+      "etichetta": "Napoli · de Giovanni"
+    },
+    {
+      "libro": "la-sostanza-del-male",
+      "testo": "Tre ragazzi uccisi nel 1985 nella gola del Bletterbach. Un forestiero vuole sapere chi è stato.",
+      "etichetta": "Alto Adige · D'Andrea"
+    },
+    {
+      "libro": "io-sono-l-abisso",
+      "testo": "Un uomo raccoglie i rifiuti degli altri. E dai rifiuti si capisce tutto.",
+      "etichetta": "Lombardia · Carrisi"
+    },
+    {
+      "titolo": "Chi manca?",
+      "testo": "Consiglia un thriller italiano a chi legge i commenti. Uno solo."
+    }
+  ]
+}

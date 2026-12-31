@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-05",
+  "tipo": "reel",
+  "stato": "da_approvare",
+  "ia": true,
+  "caption": "Paul Sheldon scrive romanzi. Annie Wilkes li ama più di quanto sia sano.\n\nMisery è del 1987 e parla di cosa succede quando un lettore pensa che la storia gli appartenga.\n\nLibro o film: tu da che parte hai cominciato?\n\n#thriller #libri #leggere #bookstagramitalia #stephenking #misery",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "titolo": "Si è svegliato nel letto della sua fan numero uno",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Fuori c'è la neve. Le gambe sono rotte.",
+      "testo": "Lei è un'ex infermiera. E ha letto tutti i suoi libri.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Poi finisce l'ultimo romanzo",
+      "testo": "Scopre che lui ha ucciso il suo personaggio preferito.",
+      "secondi": 4
+    },
+    {
+      "libro": "misery",
+      "testo": "Adesso lui deve riscriverlo. Per lei.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Tu l'hai letto o hai visto solo il film?",
+      "testo": "Rispondi nei commenti.",
+      "secondi": 3.5
+    }
+  ]
+}

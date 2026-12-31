@@ -1,0 +1,44 @@
+name: Pubblica su Instagram
+on:
+  schedule:
+    - cron: "17 17 * * *" # 18:17 in Italia con l'ora solare, 19:17 con l'ora legale
+  workflow_dispatch:
+    inputs:
+      data:
+        description: "Data del contenuto (AAAA-MM-GG). Vuoto = oggi"
+        required: false
+      prova:
+        description: "Solo prova, non pubblica"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency: pubblica-instagram
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests tzdata
+      - name: Pubblica
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          DATA: ${{ inputs.data }}
+          PROVA: ${{ inputs.prova }}
+        run: |
+          args=()
+          if [ -n "$DATA" ]; then args+=(--data "$DATA"); fi
+          if [ "$PROVA" = "true" ]; then args+=(--prova); fi
+          python scripts/publish.py "${args[@]}"
+      - name: Registra la pubblicazione
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pubblicati.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Pubblicato su Instagram"
+          git pull --rebase
+          git push

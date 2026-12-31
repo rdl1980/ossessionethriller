@@ -1,0 +1,31 @@
+[
+  {"slug":"io-sono-l-abisso","titolo":"Io sono l'abisso","autore":"Donato Carrisi","genere":"Psicologico","voto":4.5,"data":"2026-06-14","cover":"assets/io sono l'abisso.jpg","sintesi":"Due solitudini, una città, e un meccanismo narrativo che stringe senza scampo.",
+   "recensione":{
+     "occhiello":"Donato Carrisi torna al thriller psicologico più puro: un meccanismo che lavora sottopelle e non concede tregua.",
+     "voti":{"Trama":5,"Ritmo":4,"Personaggi":5,"Finale":4},
+     "scheda":{"Editore":"Longanesi","Pagine":"384","Anno":"2020"},
+     "corpo":[
+       {"h":"La trama (senza spoiler)"},
+       {"p":"In una grande città del Nord, un uomo senza nome svuota cassonetti e ripulisce le tracce degli altri. È invisibile, e gli piace esserlo. Dall'altra parte della città, una ragazzina cammina sul ciglio del nulla, ignorata da tutti. Le loro orbite, lontanissime, iniziano lentamente a piegarsi l'una verso l'altra."},
+       {"p":"Carrisi non ha fretta: dissemina dettagli che sembrano innocui e che, pagina dopo pagina, si rivelano lame. Il lettore crede di aver capito, e proprio lì scatta la trappola."},
+       {"q":"L'orrore, qui, non grida mai. Sussurra, ed è molto peggio."},
+       {"h":"Lo stile"},
+       {"p":"Carrisi usa una struttura a capitoli brevi che alterna i due protagonisti con precisione chirurgica. Non c'è un filo d'inchiostro sprecato: ogni scena giustifica la successiva, ogni dettaglio torna al momento giusto. La prosa è asciutta, quasi clinica, e questo rende la violenza ancora più straniante quando emerge."},
+       {"p":"Il romanzo sale lentamente, e c'è chi potrebbe trovare lento il primo terzo. Non è lentezza: è tensione che si accumula. Quando esplode, avete già perso il controllo."},
+       {"h":"Il verdetto"},
+       {"p":"Un thriller psicologico costruito al millimetro, dove la tensione nasce dal non detto. Non è una lettura consolatoria e non vuole esserlo. Se cercate un libro che vi resti addosso per giorni, eccolo."},
+       {"c":"Chi ama il thriller che scava nella psiche più che nell'azione. Chi non teme i finali che non assolvono nessuno."}
+     ],
+     "correlati":["shutter-island","misery","la-sostanza-del-male"]}},
+  {"slug":"l-uomo-di-neve","titolo":"L'uomo di neve","autore":"Jo Nesbø","genere":"Nordic Noir","voto":4.0,"data":"2026-06-06","cover":"assets/l'uomo di neve.jpg","sintesi":"Harry Hole sulle tracce di un killer che colpisce con la prima neve."},
+  {"slug":"l-amore-bugiardo","titolo":"L'amore bugiardo","autore":"Gillian Flynn","genere":"Psicologico","voto":4.5,"data":"2026-06-03","cover":"assets/L'amore bugiardo.jpg","sintesi":"Un matrimonio che si sgretola e una verità che si ribalta a metà libro."},
+  {"slug":"il-metodo-del-coccodrillo","titolo":"Il metodo del coccodrillo","autore":"Maurizio de Giovanni","genere":"Giallo","voto":4.0,"data":"2026-06-01","cover":"assets/il metodo del coccodrillo.jpg","sintesi":"Napoli, un ispettore solitario, un assassino che piange sulle sue vittime."},
+  {"slug":"misery","titolo":"Misery","autore":"Stephen King","genere":"Suspense","voto":5.0,"data":"2026-05-28","cover":"assets/misery.jpg","sintesi":"Un caso estremo di fandom. La claustrofobia elevata a letteratura assoluta."},
+  {"slug":"uomini-che-odiano-le-donne","titolo":"Uomini che odiano le donne","autore":"Stieg Larsson","genere":"Nordic Noir","voto":4.0,"data":"2026-05-20","cover":"assets/uomini che odiano le donne.jpg","sintesi":"Il capostipite del noir scandinavo moderno. Lisbeth Salander è ancora leggenda."},
+  {"slug":"il-silenzio-degli-innocenti","titolo":"Il silenzio degli innocenti","autore":"Thomas Harris","genere":"Suspense","voto":5.0,"data":"2026-05-14","cover":"assets/il silenzio degli innocenti.jpg","sintesi":"Hannibal Lecter. Basta il nome per capire perché è un 5/5 senza discussioni."},
+  {"slug":"il-socio","titolo":"Il socio","autore":"John Grisham","genere":"Legal","voto":4.0,"data":"2026-05-07","cover":"assets/Il socio.jpg","sintesi":"Avvocati, mafia e accordi segreti. Grisham al suo meglio."},
+  {"slug":"a-sangue-freddo","titolo":"A sangue freddo","autore":"Truman Capote","genere":"True Crime","voto":5.0,"data":"2026-04-28","cover":"assets/a sangue freddo.jpg","sintesi":"Il vero crimine raccontato con la potenza del romanzo. Irripetibile."},
+  {"slug":"la-sostanza-del-male","titolo":"La sostanza del male","autore":"Luca D'Andrea","genere":"Techno","voto":4.0,"data":"2026-04-18","cover":"assets/la sostanza del male.jpg","sintesi":"Le Dolomiti, un massacro irrisolto, una forza oscura che non si spiega con la ragione."},
+  {"slug":"shutter-island","titolo":"Shutter Island","autore":"Dennis Lehane","genere":"Psicologico","voto":4.5,"data":"2026-04-10","cover":"assets/shutter island.jpg","sintesi":"Un'isola, un manicomio criminale, una verità che non smette di cambiare forma."},
+  {"slug":"la-ragazza-del-treno","titolo":"La ragazza del treno","autore":"Paula Hawkins","genere":"Psicologico","voto":3.5,"data":"2026-03-25","cover":"assets/La ragazza del treno.jpg","sintesi":"Narratrice inaffidabile, suspense costruita bene. Non all'altezza dell'hype, ma si legge."}
+]

@@ -1,0 +1,23 @@
+name: Rinnova token Instagram
+# Il token dura 60 giorni. Il rinnovo automatico richiede il secret GH_PAT
+# (token GitHub limitato a questa repo, permesso "Secrets: read and write").
+on:
+  schedule:
+    - cron: "23 6 1,15 * *"
+  workflow_dispatch:
+jobs:
+  rinnova:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          set -euo pipefail
+          if [ -z "$IG_TOKEN" ]; then echo "IG_TOKEN non ancora configurato"; exit 0; fi
+          if [ -z "$GH_TOKEN" ]; then echo "::error::Manca GH_PAT: rinnovo automatico non attivo"; exit 1; fi
+          nuovo=$(curl -sS -G "https://graph.instagram.com/refresh_access_token" -d grant_type=ig_refresh_token --data-urlencode "access_token=$IG_TOKEN" | jq -r '.access_token // empty')
+          if [ -z "$nuovo" ]; then echo "::error::Rinnovo non riuscito: genera un nuovo token"; exit 1; fi
+          echo "::add-mask::$nuovo"
+          printf '%s' "$nuovo" | gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY"
+          echo "Token rinnovato"
