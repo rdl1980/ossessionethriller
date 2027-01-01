@@ -1,45 +1,61 @@
-"""Pubblica su Instagram il contenuto approvato del giorno.
+"""Pubblica su Instagram, tramite Buffer, il contenuto approvato del giorno.
 Uso: python scripts/publish.py [--data AAAA-MM-GG] [--prova]
-Variabili: IG_TOKEN (obbligatoria), SITO (indirizzo pubblico), IG_USERNAME (controllo di sicurezza)."""
-import argparse, json, os, sys, time
+Con --prova carica i file e crea una bozza in Buffer: su Instagram non esce nulla.
+Variabili: BUFFER_API_KEY (obbligatoria), IG_USERNAME (controllo di sicurezza)."""
+import argparse, base64, json, os, sys, time
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-API = os.environ.get("IG_API", "https://graph.instagram.com/v27.0")
-SITO = os.environ.get("SITO", "https://rdl1980.github.io/ossessionethriller").rstrip("/")
+API = os.environ.get("BUFFER_API", "https://api.buffer.com")
+CARICA = os.environ.get("BUFFER_UPLOADS", "https://uploads.buffer.com/uploads")
 UTENTE = os.environ.get("IG_USERNAME", "ossessionethriller")
-ATTESA = float(os.environ.get("IG_ATTESA", "15"))
+ATTESA = float(os.environ.get("BUFFER_ATTESA", "15"))
 REGISTRO = ROOT / "data/pubblicati.json"
 
+Q_ACCOUNT = "query { account { organizations { id } } }"
+Q_CANALI = """query($org: OrganizationId!) { channels(input: {organizationId: $org}) {
+  id name service type isDisconnected isLocked } }"""
+Q_RECENTI = """query($org: OrganizationId!, $canale: ChannelId!) {
+  posts(first: 50, input: {organizationId: $org, filter: {channelIds: [$canale], status: [sent, sending, scheduled]},
+    sort: [{field: createdAt, direction: desc}]}) { edges { node { id text status externalLink } } } }"""
+Q_CREA = """mutation($input: CreatePostInput!) { createPost(input: $input) {
+  ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }"""
+Q_STATO = "query($id: PostId!) { post(input: {id: $id}) { status externalLink error { message } } }"
 
-def api(metodo, percorso, **dati):
-    h = {"Authorization": "Bearer " + os.environ["IG_TOKEN"]}
-    r = requests.request(metodo, f"{API}/{percorso}", headers=h, timeout=90,
-                         **({"params": dati} if metodo == "GET" else {"data": dati}))
+
+def chiave():
+    k = os.environ.get("BUFFER_API_KEY", "").strip()
+    if not k:
+        sys.exit("Manca il secret BUFFER_API_KEY")
+    return {"Authorization": "Bearer " + k}
+
+
+def api(query, **variabili):
+    r = requests.post(API, headers=chiave(), json={"query": query, "variables": variabili}, timeout=90)
     try:
         j = r.json()
     except ValueError:
         j = {}
-    if not r.ok or "error" in j:
-        err = j.get("error", {})
-        sys.exit(f"Errore Instagram {r.status_code} su {percorso.split('/')[-1]}: {err.get('message', r.text[:200])}")
-    return j
+    if not r.ok or j.get("errors") or not j.get("data"):
+        err = (j.get("errors") or [{}])[0].get("message", r.text[:200])
+        sys.exit(f"Errore Buffer {r.status_code}: {err}")
+    return j["data"]
 
 
 def file_media(p):
     d = ROOT / "media" / p["data"]
-    return sorted(d.glob("[0-9]*.jpg")) if p["tipo"] == "carosello" else [d / "reel.mp4", d / "cover.jpg"]
+    return sorted(d.glob("[0-9]*.jpg")) if p["tipo"] == "carosello" else [d / "reel.mp4"]
 
 
 def controlla(p):
     f = file_media(p)
     if p["tipo"] not in ("carosello", "reel"):
         sys.exit("Tipo non valido")
-    if p["tipo"] == "carosello" and not 2 <= len(f) <= 20:
-        sys.exit("Un carosello richiede da 2 a 20 immagini")
+    if p["tipo"] == "carosello" and (len(f) != len(p["slide"]) or not 2 <= len(f) <= 10):
+        sys.exit(f"Carosello con {len(f)} immagini per {len(p['slide'])} slide")
     if any(not x.exists() for x in f):
         sys.exit("File media mancanti: esegui scripts/render.py")
     if len(p["caption"]) > 2200 or p["caption"].count("#") > 30:
@@ -47,30 +63,73 @@ def controlla(p):
     return f
 
 
-def online(u):
-    """Meta scarica i file dal sito: devono essere raggiungibili."""
-    for _ in range(12):
-        if requests.head(u, allow_redirects=True, timeout=30).ok:
-            return
-        time.sleep(ATTESA)
-    sys.exit(f"File non raggiungibile online: {u}")
+def canale():
+    """Trova l'account Instagram giusto tra i canali collegati a Buffer."""
+    for o in api(Q_ACCOUNT)["account"]["organizations"]:
+        for c in api(Q_CANALI, org=o["id"])["channels"]:
+            if c["service"] == "instagram" and c["name"].lstrip("@").lower() == UTENTE.lower():
+                if c["isDisconnected"] or c["isLocked"]:
+                    sys.exit(f"@{UTENTE} va ricollegato su Buffer")
+                if c["type"] == "profile":
+                    sys.exit(f"@{UTENTE} risulta personale: Buffer non può pubblicare da solo")
+                return o["id"], c["id"]
+    sys.exit(f"@{UTENTE} non è collegato a Buffer")
 
 
-def pronto(cid):
+def carica(org, f):
+    b = lambda s: base64.b64encode(s.encode()).decode()
+    h = {**chiave(), "Tus-Resumable": "1.0.0", "Content-Type": "application/offset+octet-stream",
+         "Upload-Metadata": f"filename {b(f.name)},organizationId {b(org)}"}
+    dati = f.read_bytes()
+    r = requests.post(CARICA, headers={**h, "Upload-Length": str(len(dati))}, data=dati, timeout=300)
+    try:
+        j = r.json()
+    except ValueError:
+        j = {}
+    if not r.ok or j.get("status") != "ready":
+        sys.exit(f"Caricamento di {f.name} non riuscito ({r.status_code}): {r.text[:200]}")
+    return j["id"]
+
+
+def crea_input(p, can, ids, prova):
+    if p["tipo"] == "carosello":
+        risorse = []
+        for i, s in zip(ids, p["slide"]):
+            alt = " ".join(filter(None, [s.get("titolo") or s.get("libro", "").replace("-", " "), s.get("testo")]))
+            risorse.append({"image": {"id": i, "metadata": {"altText": alt[:1000]}}})
+    else:
+        # copertina: fotogramma della prima scena, col testo già visibile
+        risorse = [{"video": {"id": ids[0], "metadata": {"thumbnailOffset": 1500}}}]
+    dati = {"channelId": can, "text": p["caption"], "assets": risorse, "schedulingType": "automatic",
+            "mode": "addToQueue" if prova else "shareNow",
+            "metadata": {"instagram": {"type": "post" if p["tipo"] == "carosello" else "reel",
+                                       "shouldShareToFeed": True, "isAiGenerated": bool(p.get("ia"))}}}
+    if prova:
+        dati["saveToDraft"] = True
+    return dati
+
+
+def esito(pid):
+    """Aspetta che Buffer confermi l'uscita su Instagram."""
     for _ in range(40):
-        s = api("GET", cid, fields="status_code")["status_code"]
-        if s == "FINISHED":
-            return
-        if s in ("ERROR", "EXPIRED"):
-            sys.exit(f"Instagram ha rifiutato il file (stato {s})")
+        s = api(Q_STATO, id=pid)["post"]
+        if s["status"] == "sent":
+            return s.get("externalLink")
+        if s["status"] == "error":
+            sys.exit(f"Instagram ha rifiutato il post: {(s.get('error') or {}).get('message', 'motivo non indicato')}")
         time.sleep(ATTESA)
-    sys.exit("Tempo scaduto in attesa di Instagram")
+    print("::warning::Buffer non ha ancora confermato l'uscita: controlla su Instagram")
+
+
+def registra(fatti, p, pid, link=None):
+    fatti[p["data"]] = {"id": pid, "tipo": p["tipo"], **({"link": link} if link else {})}
+    REGISTRO.write_text(json.dumps(fatti, indent=2), encoding="utf-8")
 
 
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("--data", default=datetime.now(ZoneInfo("Europe/Rome")).date().isoformat())
-    a.add_argument("--prova", action="store_true", help="controlla tutto senza pubblicare")
+    a.add_argument("--prova", action="store_true", help="crea solo una bozza in Buffer")
     a = a.parse_args()
     f = ROOT / "contenuti" / f"{a.data}.json"
     if not f.exists():
@@ -82,32 +141,22 @@ def main():
     file = controlla(p)
     if p["stato"] != "approvato" and not a.prova:
         return print(f"{a.data} non è approvato (stato: {p['stato']}): non pubblico")
-    io = api("GET", "me", fields="user_id,username")
-    io = io.get("data", [io])[0]
-    if io["username"].lower() != UTENTE.lower():
-        sys.exit(f"Il token appartiene a @{io['username']}, non a @{UTENTE}")
-    uid = io["user_id"]
-    link = [f"{SITO}/media/{p['data']}/{x.name}" for x in file]
-    for u in link:
-        online(u)
+    org, can = canale()
+    if not a.prova:
+        # se un'esecuzione precedente ha pubblicato ma non ha salvato il registro, evita il doppione
+        for e in api(Q_RECENTI, org=org, canale=can)["posts"]["edges"]:
+            if e["node"]["text"].strip() == p["caption"].strip():
+                registra(fatti, p, e["node"]["id"], e["node"].get("externalLink"))
+                return print(f"{a.data} è già su Buffer ({e['node']['status']}): aggiorno solo il registro")
+    ids = [carica(org, x) for x in file]
+    r = api(Q_CREA, input=crea_input(p, can, ids, a.prova))["createPost"]
+    if not r.get("post"):
+        sys.exit(f"Buffer ha rifiutato il post: {r.get('message')}")
+    pid = r["post"]["id"]
     if a.prova:
-        return print(f"Prova riuscita: @{io['username']}, {p['tipo']}, {len(link)} file online. Nulla è stato pubblicato.")
-    extra = {"caption": p["caption"], "is_ai_generated": "true" if p.get("ia") else "false"}
-    if p["tipo"] == "carosello":
-        figli = []
-        for u, s in zip(link, p["slide"]):
-            alt = " ".join(filter(None, [s.get("titolo") or s.get("libro", "").replace("-", " "), s.get("testo")]))
-            figli.append(api("POST", f"{uid}/media", image_url=u, is_carousel_item="true", alt_text=alt[:1000])["id"])
-        for c in figli:
-            pronto(c)
-        cid = api("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(figli), **extra)["id"]
-    else:
-        cid = api("POST", f"{uid}/media", media_type="REELS", video_url=link[0], cover_url=link[1], share_to_feed="true", **extra)["id"]
-    pronto(cid)
-    mid = api("POST", f"{uid}/media_publish", creation_id=cid)["id"]
-    fatti[a.data] = {"id": mid, "tipo": p["tipo"]}
-    REGISTRO.write_text(json.dumps(fatti, indent=2), encoding="utf-8")
-    print(f"Pubblicato: {p['tipo']} {a.data}, id {mid}")
+        return print(f"Prova riuscita: bozza {p['tipo']} creata in Buffer per @{UTENTE}, {len(ids)} file. Su Instagram non è uscito nulla.")
+    registra(fatti, p, pid, esito(pid))
+    print(f"Pubblicato: {p['tipo']} {a.data}, id {pid}")
 
 
 if __name__ == "__main__":

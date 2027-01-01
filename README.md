@@ -14,10 +14,9 @@ L'orario è indicativo: GitHub può avviare i lavori programmati con ritardo.
 ## Configurazione, una volta sola
 
 1. **Instagram**: Impostazioni > Tipo di account > passa a un account professionale (Creator o Business).
-2. **App Meta**: su https://developers.facebook.com/apps crea un'app di tipo Business e aggiungi il prodotto Instagram.
-3. **Token**: Instagram > API setup with Instagram business login > aggiungi l'account e premi *Generate token*. Servono i permessi `instagram_business_basic` e `instagram_business_content_publish`. Il token dura 60 giorni.
-4. **GitHub**: nella repo, Settings > Secrets and variables > Actions > New repository secret. Nome `IG_TOKEN`, valore il token.
-5. **Rinnovo automatico**: crea un token GitHub *fine-grained* limitato a questa repo, permesso *Secrets: read and write*, e salvalo come secret `GH_PAT`. Senza, il token Instagram va rigenerato a mano entro 60 giorni.
-6. **Prova**: Actions > Pubblica su Instagram > Run workflow, data `2027-01-04`, casella prova attiva. Non pubblica nulla.
+2. **Buffer**: crea un account su https://buffer.com e collega Instagram con *Connect to Instagram* (non serve Facebook).
+3. **Chiave API**: su Buffer, Settings > API. Servono lettura account, lettura e scrittura dei post, `assets:read` e `assets:write`.
+4. **GitHub**: nella repo, Settings > Secrets and variables > Actions > New repository secret. Nome `BUFFER_API_KEY`, valore la chiave.
+5. **Prova**: Actions > Pubblica su Instagram > Run workflow, data `2027-01-04`, casella prova attiva. Crea una bozza in Buffer, su Instagram non esce nulla.
 
-I token vanno solo nei Secrets, mai nei file o in chat.
+Le chiavi vanno solo nei Secrets, mai nei file o in chat.

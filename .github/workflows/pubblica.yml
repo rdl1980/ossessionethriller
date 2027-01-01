@@ -8,7 +8,7 @@ on:
         description: "Data del contenuto (AAAA-MM-GG). Vuoto = oggi"
         required: false
       prova:
-        description: "Solo prova, non pubblica"
+        description: "Solo prova: crea una bozza in Buffer, non pubblica"
         type: boolean
         default: true
 permissions:
@@ -25,7 +25,7 @@ jobs:
       - run: pip install requests tzdata
       - name: Pubblica
         env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           DATA: ${{ inputs.data }}
           PROVA: ${{ inputs.prova }}
         run: |
