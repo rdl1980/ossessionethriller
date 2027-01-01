@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-24",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Lincoln Rhyme era il migliore sulla scena del crimine. Adesso la scena del crimine deve arrivare da lui.\n\nIl collezionista di ossa di Jeffery Deaver è del 1997 ed è il primo libro della serie.\n\nQuanti ne hai letti?\n\n#thriller #libri #leggere #bookstagramitalia #jefferydeaver #lincolnrhyme",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "titolo": "Deve fermare un assassino. Non può alzarsi dal letto.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Lincoln Rhyme è un criminologo",
+      "testo": "Dopo un incidente è quasi del tutto paralizzato.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Qualcuno deve andare al posto suo",
+      "testo": "Amelia Sachs è un'agente di pattuglia. La scientifica non è il suo mestiere.",
+      "secondi": 4.5
+    },
+    {
+      "libro": "il-collezionista-di-ossa",
+      "testo": "L'assassino lascia indizi. Il tempo è poco.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Quanti libri di Rhyme hai letto?",
+      "testo": "Scrivi il numero nei commenti.",
+      "secondi": 3.5
+    }
+  ]
+}

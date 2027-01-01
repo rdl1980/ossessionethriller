@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-22",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Dieci persone arrivano su un'isola. Il padrone di casa non si presenta, ma qualcuno sa cosa hanno fatto.\n\nDieci piccoli indiani è del 1939. Agatha Christie chiude tutti in una casa e comincia a contare.\n\nTu a che punto hai capito chi era? Senza dirlo.\n\n#thriller #libri #leggere #bookstagramitalia #agathachristie #diecipiccoliindiani",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "titolo": "Dieci persone su un'isola. Il padrone di casa non c'è.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Dopo cena parte un disco",
+      "testo": "Una voce accusa ognuno di loro di un omicidio.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Sul tavolo ci sono dieci statuine",
+      "testo": "Muore il primo. Le statuine diventano nove.",
+      "secondi": 4
+    },
+    {
+      "libro": "dieci-piccoli-indiani",
+      "testo": "E dall'isola non si può andare via.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Hai capito chi era prima della fine?",
+      "testo": "Sì o no. Niente nomi nei commenti.",
+      "secondi": 3.5
+    }
+  ]
+}

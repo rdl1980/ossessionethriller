@@ -1,0 +1,44 @@
+{
+  "data": "2027-01-25",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Rebecca è il nome nel titolo, ma non è la donna che racconta la storia. Quella il suo nome non lo dice mai.\n\nQuattro cose su Rebecca di Daphne du Maurier, senza dirti cosa succede a Manderley.\n\nL'hai letto o hai visto Hitchcock?\n\n#thriller #libri #leggere #bookstagramitalia #daphnedumaurier #rebecca #hitchcock",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "etichetta": "Senza spoiler",
+      "titolo": "La protagonista non dice mai il suo nome",
+      "testo": "Quattro cose su Rebecca la prima moglie."
+    },
+    {
+      "etichetta": "Uno",
+      "titolo": "Chi racconta resta anonima",
+      "testo": "È la seconda moglie. Il nome non lo sapremo mai."
+    },
+    {
+      "etichetta": "Due",
+      "titolo": "Rebecca è già morta",
+      "testo": "Quando comincia la storia lei non c'è più. Eppure a Manderley è ancora dappertutto."
+    },
+    {
+      "etichetta": "Tre",
+      "titolo": "Manderley somiglia a una casa vera",
+      "testo": "Si chiama Menabilly, in Cornovaglia. Du Maurier ci andò a vivere anni dopo."
+    },
+    {
+      "etichetta": "Quattro",
+      "titolo": "Il film vince l'Oscar, Hitchcock no",
+      "testo": "Rebecca, del 1940, è premiato come miglior film. Lui, come regista, non l'ha mai vinto."
+    },
+    {
+      "libro": "rebecca-la-prima-moglie",
+      "testo": "È uscito nel 1938. La governante, signora Danvers, fa ancora paura.",
+      "etichetta": "Il romanzo"
+    },
+    {
+      "titolo": "Libro o Hitchcock?",
+      "testo": "Da dove hai cominciato? Scrivilo nei commenti."
+    }
+  ]
+}

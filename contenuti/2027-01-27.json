@@ -1,0 +1,44 @@
+{
+  "data": "2027-01-27",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Cinque indizi, cinque thriller. Prova a indovinare prima di leggere qui sotto.\n\nSoluzioni, nell'ordine: Dieci piccoli indiani, Almost Blue, Non è un paese per vecchi, Il nome della rosa, L'uomo di neve.\n\nQuanti ne hai presi?\n\n#thriller #libri #leggere #bookstagramitalia #quizlibri #indovinaillibro",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "etichetta": "Gioco",
+      "titolo": "Indovina il thriller da un oggetto",
+      "testo": "Cinque indizi. Le soluzioni sono nella caption."
+    },
+    {
+      "etichetta": "Indizio uno",
+      "titolo": "Dieci statuine su un tavolo",
+      "testo": "Ogni tanto ne manca una."
+    },
+    {
+      "etichetta": "Indizio due",
+      "titolo": "Uno scanner per ascoltare la città",
+      "testo": "Chi lo usa non può vederla."
+    },
+    {
+      "etichetta": "Indizio tre",
+      "titolo": "Una borsa piena di soldi",
+      "testo": "Era meglio lasciarla nel deserto."
+    },
+    {
+      "etichetta": "Indizio quattro",
+      "titolo": "Una biblioteca proibita",
+      "testo": "Ci entra solo il bibliotecario. In teoria."
+    },
+    {
+      "etichetta": "Indizio cinque",
+      "titolo": "Una sciarpa rosa",
+      "testo": "È finita al collo sbagliato."
+    },
+    {
+      "titolo": "Quanti ne hai indovinati?",
+      "testo": "Scrivi il punteggio nei commenti. Senza barare."
+    }
+  ]
+}

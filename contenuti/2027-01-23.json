@@ -1,0 +1,44 @@
+{
+  "data": "2027-01-23",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Prima di questi libri facevano altro. Uno insegnava, uno faceva ridere, uno stava in tribunale.\n\nPoi è uscito il loro primo romanzo, ed è andata bene subito.\n\nQual è l'esordio che ti ha colpito di più?\n\n#thriller #libri #leggere #bookstagramitalia #esordio #scrittori",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "etichetta": "Buona la prima",
+      "titolo": "Il primo romanzo che hanno pubblicato",
+      "testo": "Cinque esordi che non sembrano esordi."
+    },
+    {
+      "libro": "il-nome-della-rosa",
+      "testo": "Era un professore di semiotica. Il romanzo esce nel 1980 e l'anno dopo vince lo Strega.",
+      "etichetta": "Umberto Eco"
+    },
+    {
+      "libro": "io-uccido",
+      "testo": "Il pubblico lo conosceva come comico e cantante. Nel 2002 arriva questo.",
+      "etichetta": "Giorgio Faletti"
+    },
+    {
+      "libro": "presunto-innocente",
+      "testo": "Era viceprocuratore federale a Chicago. Ne ha scritto una buona parte sul treno, andando al lavoro.",
+      "etichetta": "Scott Turow"
+    },
+    {
+      "libro": "la-paziente-silenziosa",
+      "testo": "Scriveva per il cinema ed era deluso. Ha provato con un romanzo, uscito nel 2019.",
+      "etichetta": "Alex Michaelides"
+    },
+    {
+      "libro": "il-suggeritore",
+      "testo": "Esce nel 2009 e lo stesso anno vince il Bancarella.",
+      "etichetta": "Donato Carrisi"
+    },
+    {
+      "titolo": "Quale esordio ti ha colpito di più?",
+      "testo": "Anche fuori da questa lista. Nei commenti."
+    }
+  ]
+}

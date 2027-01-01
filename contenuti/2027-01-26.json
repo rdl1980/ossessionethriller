@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-26",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Alicia Berenson dipinge. Una sera spara al marito, poi non dice più una parola.\n\nAl posto delle parole c'è un autoritratto, con un titolo preso da una tragedia greca.\n\nLa paziente silenziosa di Alex Michaelides: in quanti giorni l'hai finito?\n\n#thriller #libri #leggere #bookstagramitalia #alexmichaelides #lapazientesilenziosa",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "titolo": "Ha sparato al marito. Poi non ha più parlato.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Alicia è una pittrice",
+      "testo": "Dopo il delitto dipinge un autoritratto. Lo intitola Alcesti.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Uno psicoterapeuta vuole farla parlare",
+      "testo": "Si fa assumere nella clinica dove è rinchiusa.",
+      "secondi": 4
+    },
+    {
+      "libro": "la-paziente-silenziosa",
+      "testo": "Lei ha un motivo per tacere.",
+      "secondi": 4
+    },
+    {
+      "titolo": "In quanti giorni l'hai finito?",
+      "testo": "Scrivilo nei commenti.",
+      "secondi": 3.5
+    }
+  ]
+}
