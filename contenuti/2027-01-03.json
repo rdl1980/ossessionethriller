@@ -1,0 +1,44 @@
+{
+  "data": "2027-01-03",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Cinque film che forse conosci a memoria. E cinque libri che magari hai saltato.\n\nPrima il libro o prima il film? Scegli una parte e difendila nei commenti.\n\n#thriller #libri #leggere #bookstagramitalia #dallibroalfilm #cinema",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "etichetta": "Dalla pagina allo schermo",
+      "titolo": "Hai visto il film. Ti manca il libro.",
+      "testo": "Cinque thriller da recuperare."
+    },
+    {
+      "libro": "misery",
+      "testo": "Al cinema nel 1990, regia di Rob Reiner. Kathy Bates ci ha vinto l'Oscar.",
+      "etichetta": "Stephen King"
+    },
+    {
+      "libro": "il-silenzio-degli-innocenti",
+      "testo": "Al cinema nel 1991. Cinque Oscar, compreso quello per il miglior film.",
+      "etichetta": "Thomas Harris"
+    },
+    {
+      "libro": "il-socio",
+      "testo": "Al cinema nel 1993, con Tom Cruise e la regia di Sydney Pollack.",
+      "etichetta": "John Grisham"
+    },
+    {
+      "libro": "shutter-island",
+      "testo": "Al cinema nel 2010. Scorsese dirige, DiCaprio indaga.",
+      "etichetta": "Dennis Lehane"
+    },
+    {
+      "libro": "l-amore-bugiardo",
+      "testo": "Al cinema nel 2014. David Fincher dirige, Gillian Flynn firma la sceneggiatura.",
+      "etichetta": "Gillian Flynn"
+    },
+    {
+      "titolo": "Prima il libro o prima il film?",
+      "testo": "Una sola risposta ammessa. Nei commenti."
+    }
+  ]
+}

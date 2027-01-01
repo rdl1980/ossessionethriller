@@ -1,44 +1,34 @@
 {
   "data": "2027-01-04",
-  "tipo": "carosello",
+  "tipo": "reel",
   "stato": "approvato",
   "ia": true,
-  "caption": "Il thriller giusto dipende dalla serata.\n\nTi va di restare chiuso in una stanza con Annie Wilkes o preferisci la neve di Oslo? Qui trovi cinque libri per cinque umori diversi, tutti senza spoiler.\n\nTu quale apri stasera?\n\n#thriller #libri #leggere #bookstagramitalia #thrillerpsicologico",
+  "caption": "Un pupazzo di neve non ha mai fatto paura a nessuno. Poi arriva Jo Nesbø.\n\nL'uomo di neve è il settimo romanzo con Harry Hole, ma si può leggere anche da solo.\n\nQual è il tuo Nesbø preferito?\n\n#thriller #libri #leggere #bookstagramitalia #jonesbo #nordicnoir",
   "slide": [
     {
       "personaggio": "mr-thriller",
-      "etichetta": "Guida alla scelta",
-      "titolo": "Che thriller sei stasera?",
-      "testo": "Cinque umori, cinque libri. Scorri."
+      "titolo": "La prima neve a Oslo. Una donna sparisce.",
+      "secondi": 3.5
     },
     {
-      "libro": "misery",
-      "testo": "Un uomo in un letto, una donna alla porta. Quasi tutto il romanzo sta in una stanza.",
-      "etichetta": "Vuoi sentirti in trappola"
+      "titolo": "In giardino c'è un pupazzo di neve",
+      "testo": "Nessuno in casa l'ha fatto.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Guarda verso la finestra",
+      "testo": "E al collo ha la sciarpa di lei.",
+      "secondi": 4
     },
     {
       "libro": "l-uomo-di-neve",
-      "testo": "Oslo, la prima neve, una donna che sparisce nella notte. Copriti.",
-      "etichetta": "Vuoi il gelo"
+      "testo": "Il caso tocca a Harry Hole.",
+      "secondi": 4
     },
     {
-      "libro": "a-sangue-freddo",
-      "testo": "Kansas, 1959. È successo davvero, e Capote lo racconta come un romanzo.",
-      "etichetta": "Vuoi una storia vera"
-    },
-    {
-      "libro": "l-amore-bugiardo",
-      "testo": "Lei scompare il giorno dell'anniversario. Lui sorride nel momento sbagliato.",
-      "etichetta": "Vuoi dubitare di tutti"
-    },
-    {
-      "libro": "uomini-che-odiano-le-donne",
-      "testo": "Un'isola, una famiglia ricca, una ragazza svanita da quasi quarant'anni.",
-      "etichetta": "Vuoi un'indagine lunga"
-    },
-    {
-      "titolo": "Quale apri stasera?",
-      "testo": "Scrivilo nei commenti. E salva il post per la prossima volta che fissi la libreria senza decidere."
+      "titolo": "Il tuo Nesbø preferito?",
+      "testo": "Scrivilo nei commenti.",
+      "secondi": 3
     }
   ]
 }

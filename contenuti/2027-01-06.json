@@ -1,44 +1,34 @@
 {
   "data": "2027-01-06",
-  "tipo": "carosello",
+  "tipo": "reel",
   "stato": "approvato",
   "ia": true,
-  "caption": "Cinque film che forse conosci a memoria. E cinque libri che magari hai saltato.\n\nPrima il libro o prima il film? Scegli una parte e difendila nei commenti.\n\n#thriller #libri #leggere #bookstagramitalia #dallibroalfilm #cinema",
+  "caption": "Holcomb, novembre 1959. I Clutter vengono uccisi nella loro casa e un paese intero comincia a chiudere le porte a chiave.\n\nCapote legge la notizia sul giornale e parte. Ne esce A sangue freddo.\n\nTu il true crime lo leggi o preferisci che resti finzione?\n\n#thriller #libri #leggere #bookstagramitalia #truecrime #trumancapote",
   "slide": [
     {
       "personaggio": "lady-thriller",
-      "etichetta": "Dalla pagina allo schermo",
-      "titolo": "Hai visto il film. Ti manca il libro.",
-      "testo": "Cinque thriller da recuperare."
+      "titolo": "Sembra un romanzo. È successo davvero.",
+      "secondi": 3.5
     },
     {
-      "libro": "misery",
-      "testo": "Al cinema nel 1990, regia di Rob Reiner. Kathy Bates ci ha vinto l'Oscar.",
-      "etichetta": "Stephen King"
+      "titolo": "Holcomb, Kansas. Novembre 1959.",
+      "testo": "Una famiglia viene uccisa in casa. Quattro persone, nessun motivo apparente.",
+      "secondi": 4.5
     },
     {
-      "libro": "il-silenzio-degli-innocenti",
-      "testo": "Al cinema nel 1991. Cinque Oscar, compreso quello per il miglior film.",
-      "etichetta": "Thomas Harris"
+      "titolo": "Truman Capote parte per il Kansas",
+      "testo": "Con lui c'è Harper Lee. Il libro esce anni dopo.",
+      "secondi": 4
     },
     {
-      "libro": "il-socio",
-      "testo": "Al cinema nel 1993, con Tom Cruise e la regia di Sydney Pollack.",
-      "etichetta": "John Grisham"
+      "libro": "a-sangue-freddo",
+      "testo": "Il fatto di cronaca che ha cambiato il true crime.",
+      "secondi": 4
     },
     {
-      "libro": "shutter-island",
-      "testo": "Al cinema nel 2010. Scorsese dirige, DiCaprio indaga.",
-      "etichetta": "Dennis Lehane"
-    },
-    {
-      "libro": "l-amore-bugiardo",
-      "testo": "Al cinema nel 2014. David Fincher dirige, Gillian Flynn firma la sceneggiatura.",
-      "etichetta": "Gillian Flynn"
-    },
-    {
-      "titolo": "Prima il libro o prima il film?",
-      "testo": "Una sola risposta ammessa. Nei commenti."
+      "titolo": "True crime: sì o no?",
+      "testo": "Dimmelo nei commenti.",
+      "secondi": 3
     }
   ]
 }

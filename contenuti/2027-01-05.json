@@ -1,34 +1,43 @@
 {
   "data": "2027-01-05",
-  "tipo": "reel",
+  "tipo": "carosello",
   "stato": "approvato",
   "ia": true,
-  "caption": "Paul Sheldon scrive romanzi. Annie Wilkes li ama più di quanto sia sano.\n\nMisery è del 1987 e parla di cosa succede quando un lettore pensa che la storia gli appartenga.\n\nLibro o film: tu da che parte hai cominciato?\n\n#thriller #libri #leggere #bookstagramitalia #stephenking #misery",
+  "caption": "Tutti ricordano lui. Ma il libro segue lei.\n\nQuattro cose su Il silenzio degli innocenti, senza rovinare niente a chi deve ancora leggerlo.\n\nLecter o Clarice: chi ti è rimasto più addosso?\n\n#thriller #libri #leggere #bookstagramitalia #hanniballecter #thomasharris",
   "slide": [
     {
-      "personaggio": "lady-thriller",
-      "titolo": "Si è svegliato nel letto della sua fan numero uno",
-      "secondi": 3.5
+      "personaggio": "mr-thriller",
+      "etichetta": "Senza spoiler",
+      "titolo": "Hannibal Lecter non è il protagonista",
+      "testo": "Quattro cose su Il silenzio degli innocenti."
     },
     {
-      "titolo": "Fuori c'è la neve. Le gambe sono rotte.",
-      "testo": "Lei è un'ex infermiera. E ha letto tutti i suoi libri.",
-      "secondi": 4
+      "etichetta": "Uno",
+      "titolo": "La protagonista è Clarice",
+      "testo": "Clarice Starling studia ancora all'accademia dell'FBI quando la mandano a parlare con Lecter."
     },
     {
-      "titolo": "Poi finisce l'ultimo romanzo",
-      "testo": "Scopre che lui ha ucciso il suo personaggio preferito.",
-      "secondi": 4
+      "etichetta": "Due",
+      "titolo": "Lecter era già comparso",
+      "testo": "Thomas Harris lo presenta nel 1981, in Red Dragon. Il silenzio degli innocenti arriva nel 1988."
     },
     {
-      "libro": "misery",
-      "testo": "Adesso lui deve riscriverlo. Per lei.",
-      "secondi": 4
+      "etichetta": "Tre",
+      "titolo": "L'assassino da fermare è un altro",
+      "testo": "Si chiama Buffalo Bill. Lecter è in cella, e ha qualcosa da offrire in cambio di qualcos'altro."
     },
     {
-      "titolo": "Tu l'hai letto o hai visto solo il film?",
-      "testo": "Rispondi nei commenti.",
-      "secondi": 3.5
+      "etichetta": "Quattro",
+      "titolo": "Al cinema ha fatto cinquina",
+      "testo": "Miglior film, regia, attore, attrice e sceneggiatura non originale. È successo a pochissimi titoli."
+    },
+    {
+      "libro": "il-silenzio-degli-innocenti",
+      "testo": "Se conosci solo il film, qui trovi molto più spazio nella testa di Clarice."
+    },
+    {
+      "titolo": "Lecter o Clarice?",
+      "testo": "Chi ti è rimasto più addosso? Scrivilo nei commenti."
     }
   ]
 }
