@@ -1,0 +1,34 @@
+{
+  "data": "2027-02-05",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Rusty Sabich deve scoprire chi ha ucciso una collega. C'è una cosa che dovrebbe dire subito, e non la dice.\n\nPresunto innocente di Scott Turow è del 1987.\n\nTu lo avresti detto?\n\n#thriller #libri #leggere #bookstagramitalia #scottturow #legalthriller",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "titolo": "Indaga sull'omicidio della sua ex amante.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Rusty Sabich è un viceprocuratore",
+      "testo": "La vittima era una collega. Il caso lo affidano a lui.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Poi le prove portano a lui",
+      "testo": "E deve difendersi davanti a un giudice, lui che accusava gli altri.",
+      "secondi": 4.5
+    },
+    {
+      "libro": "presunto-innocente",
+      "testo": "Il titolo è una regola. Qui diventa un dubbio.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Tu lo avresti detto subito?",
+      "testo": "Che avevi avuto una storia con lei. Sì o no, nei commenti.",
+      "secondi": 3.5
+    }
+  ]
+}

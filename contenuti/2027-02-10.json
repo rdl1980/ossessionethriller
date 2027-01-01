@@ -1,0 +1,39 @@
+{
+  "data": "2027-02-10",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Mancano quattro giorni a San Valentino. Se la cena romantica non fa per te, qui ci sono quattro coppie messe peggio.\n\nNiente spoiler: solo come comincia.\n\nCon quale coppia non usciresti mai a cena?\n\n#thriller #libri #leggere #bookstagramitalia #sanvalentino #coppie",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "etichetta": "Anti San Valentino",
+      "titolo": "Quattro coppie da cui stare alla larga",
+      "testo": "San Valentino è tra quattro giorni."
+    },
+    {
+      "libro": "l-amore-bugiardo",
+      "testo": "Nick e Amy. Lei scompare il giorno del quinto anniversario.",
+      "etichetta": "Sposati da cinque anni"
+    },
+    {
+      "libro": "rebecca-la-prima-moglie",
+      "testo": "Lui è vedovo e lei è la seconda moglie. In casa comanda ancora la prima.",
+      "etichetta": "Appena sposati"
+    },
+    {
+      "libro": "la-paziente-silenziosa",
+      "testo": "Alicia e Gabriel sembravano felici. Poi lei gli ha sparato.",
+      "etichetta": "Una coppia invidiata"
+    },
+    {
+      "libro": "la-ragazza-del-treno",
+      "testo": "Rachel li guarda ogni giorno dal finestrino. Le sembrano perfetti.",
+      "etichetta": "Visti dal treno"
+    },
+    {
+      "titolo": "Con chi non usciresti mai a cena?",
+      "testo": "Scegli la coppia nei commenti."
+    }
+  ]
+}

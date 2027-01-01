@@ -1,0 +1,34 @@
+{
+  "data": "2027-02-11",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Un commissario indaga su un omicidio in una città universitaria tra le montagne. A centinaia di chilometri, un tenente indaga su una tomba profanata.\n\nNon si conoscono. Il caso è lo stesso.\n\nI fiumi di porpora di Jean-Christophe Grangé: hai visto il film con Jean Reno e Vincent Cassel?\n\n#thriller #libri #leggere #bookstagramitalia #grange #ifiumidiporpora",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "titolo": "Due poliziotti, due casi. Non sanno che è lo stesso.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Il primo ha un cadavere",
+      "testo": "È incastrato nella roccia, tra le montagne vicino a Grenoble.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Il secondo ha una tomba",
+      "testo": "È quella di un bambino. Qualcuno l'ha profanata.",
+      "secondi": 4
+    },
+    {
+      "libro": "i-fiumi-di-porpora",
+      "testo": "Uno parte da un morto, l'altro da una tomba.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Hai visto il film?",
+      "testo": "Con Jean Reno e Vincent Cassel. Sì o no nei commenti.",
+      "secondi": 3.5
+    }
+  ]
+}

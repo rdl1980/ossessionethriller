@@ -1,0 +1,39 @@
+{
+  "data": "2027-02-08",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Hai già visto la serie? Il libro è arrivato prima.\n\nQuattro thriller finiti in televisione, con gli attori che hanno prestato il volto ai personaggi.\n\nQuale serie ti è piaciuta più del libro?\n\n#thriller #libri #leggere #bookstagramitalia #serietv #daleggere",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "etichetta": "Libri e serie",
+      "titolo": "La serie l'hai vista. Il libro?",
+      "testo": "Quattro thriller passati in televisione."
+    },
+    {
+      "libro": "presunto-innocente",
+      "testo": "Nella serie del 2024 Rusty Sabich è Jake Gyllenhaal. Al cinema era stato Harrison Ford.",
+      "etichetta": "Apple TV"
+    },
+    {
+      "libro": "il-nome-della-rosa",
+      "testo": "Nel 2019 Guglielmo da Baskerville è John Turturro.",
+      "etichetta": "Rai 1"
+    },
+    {
+      "libro": "la-verita-sul-caso-harry-quebert",
+      "testo": "Nella miniserie del 2018 Harry Quebert è Patrick Dempsey.",
+      "etichetta": "Sky Atlantic"
+    },
+    {
+      "libro": "fiori-sopra-l-inferno",
+      "testo": "Nel 2023 Teresa Battaglia è Elena Sofia Ricci.",
+      "etichetta": "Rai 1"
+    },
+    {
+      "titolo": "Quale serie batte il libro?",
+      "testo": "Se esiste. Scrivila nei commenti."
+    }
+  ]
+}

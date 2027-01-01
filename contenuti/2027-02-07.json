@@ -1,0 +1,34 @@
+{
+  "data": "2027-02-07",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Simone è cieco e passa le notti ad ascoltare Bologna con uno scanner. Una notte sente la voce sbagliata.\n\nAlmost Blue di Carlo Lucarelli prende il titolo da una canzone che Simone ascolta cantata da Chet Baker.\n\nTu che colore daresti alla tua voce?\n\n#thriller #libri #leggere #bookstagramitalia #carlolucarelli #almostblue #bologna",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "titolo": "Non ha mai visto l'assassino. Lo ha sentito.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Simone è cieco",
+      "testo": "Di notte ascolta Bologna con uno scanner. Ogni voce per lui ha un colore.",
+      "secondi": 4.5
+    },
+    {
+      "titolo": "L'assassino cambia identità",
+      "testo": "Prende quella delle sue vittime. La voce però lo tradisce.",
+      "secondi": 4
+    },
+    {
+      "libro": "almost-blue",
+      "testo": "Bologna, un pezzo jazz e una voce che fa paura.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Che colore ha la tua voce?",
+      "testo": "Scrivilo nei commenti.",
+      "secondi": 3
+    }
+  ]
+}

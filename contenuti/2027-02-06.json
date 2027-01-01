@@ -1,0 +1,44 @@
+{
+  "data": "2027-02-06",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Dicembre 1926. Agatha Christie esce di casa in macchina e per undici giorni nessuno sa dove sia.\n\nNon è la trama di un suo romanzo. È successo a lei.\n\nSecondo te cosa è successo davvero?\n\n#thriller #libri #leggere #bookstagramitalia #agathachristie #misteri",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "etichetta": "Storia vera",
+      "titolo": "Agatha Christie è sparita per undici giorni",
+      "testo": "Non è un romanzo. È successo a lei."
+    },
+    {
+      "etichetta": "La sera",
+      "titolo": "3 dicembre 1926",
+      "testo": "Ad agosto il marito le aveva chiesto il divorzio. Quella sera lei prende la macchina e se ne va."
+    },
+    {
+      "etichetta": "Il giorno dopo",
+      "titolo": "Trovano solo l'auto",
+      "testo": "È abbandonata vicino a Guildford. Dentro ci sono dei vestiti. Di lei, niente."
+    },
+    {
+      "etichetta": "Le ricerche",
+      "titolo": "La cercano in migliaia",
+      "testo": "Polizia e volontari battono la campagna del Surrey. La notizia finisce in prima pagina."
+    },
+    {
+      "etichetta": "Undici giorni dopo",
+      "titolo": "Era in un albergo di Harrogate",
+      "testo": "Si era registrata con il cognome dell'amante del marito."
+    },
+    {
+      "libro": "dieci-piccoli-indiani",
+      "testo": "Disse di non ricordare nulla. Tredici anni dopo pubblicò questo romanzo.",
+      "etichetta": "Agatha Christie"
+    },
+    {
+      "titolo": "Secondo te cosa è successo?",
+      "testo": "Le ipotesi sono tante, la certezza non c'è. Scrivi la tua."
+    }
+  ]
+}
