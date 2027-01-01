@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-10",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Lo stipendio è alto, l'auto è nuova, il mutuo è quasi un regalo. Mitch McDeere ha Harvard alle spalle e pensa di avercela fatta.\n\nIl socio di John Grisham è del 1991 e comincia come il sogno di ogni neolaureato.\n\nTu a che punto avresti letto le clausole scritte in piccolo?\n\n#thriller #libri #leggere #bookstagramitalia #johngrisham #legalthriller",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "titolo": "L'offerta di lavoro era troppo bella",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Stipendio alto. Auto nuova. Mutuo agevolato.",
+      "testo": "Mitch arriva da Harvard. Accetta.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Poi scopre quanti colleghi sono morti",
+      "testo": "Tutti avvocati dello stesso studio.",
+      "secondi": 4
+    },
+    {
+      "libro": "il-socio",
+      "testo": "E lui ha già firmato.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Tu avresti accettato?",
+      "testo": "Sì o no, nei commenti.",
+      "secondi": 3.5
+    }
+  ]
+}

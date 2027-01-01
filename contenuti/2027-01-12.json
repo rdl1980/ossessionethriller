@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-12",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "1954, un'isola al largo di Boston. Una paziente è sparita da una stanza chiusa a chiave.\n\nShutter Island di Dennis Lehane è uno di quei libri di cui è meglio sapere poco. Se conosci il finale, tienilo per te.\n\nTu ci saliresti, su quel traghetto?\n\n#thriller #libri #leggere #bookstagramitalia #dennislehane #shutterisland",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "titolo": "La stanza era chiusa. Lei non c'è più.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "1954. Un manicomio criminale su un'isola.",
+      "testo": "Una paziente è sparita. Nessuno sa spiegare come.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Arriva un agente federale",
+      "testo": "Sbarca dal traghetto. Poi arriva l'uragano, e non si riparte.",
+      "secondi": 4
+    },
+    {
+      "libro": "shutter-island",
+      "testo": "Meno ne sai, meglio è.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Tu saliresti su quel traghetto?",
+      "testo": "Rispondi nei commenti. Senza spoiler.",
+      "secondi": 3.5
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "data": "2027-01-09",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Un titolo tradotto a volte racconta un altro libro.\n\nQui ce ne sono cinque che, passando da una lingua all'altra, hanno cambiato faccia. Uno, in norvegese, è il più innocuo che si possa immaginare.\n\nQuale titolo preferisci nella versione originale?\n\n#thriller #libri #leggere #bookstagramitalia #traduzione #curiositalibri",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "etichetta": "Persi in traduzione",
+      "titolo": "Stesso libro, altro titolo",
+      "testo": "Cinque libri, cinque traduzioni. Scorri."
+    },
+    {
+      "libro": "uomini-che-odiano-le-donne",
+      "testo": "In svedese il titolo è proprio questo. In inglese è diventato The Girl with the Dragon Tattoo.",
+      "etichetta": "Il più cambiato"
+    },
+    {
+      "libro": "l-amore-bugiardo",
+      "testo": "In originale è Gone Girl, la ragazza sparita. In italiano si parla d'amore.",
+      "etichetta": "Il più lontano"
+    },
+    {
+      "libro": "shutter-island",
+      "testo": "In Italia era uscito come L'isola della paura. Questa edizione riprende il titolo originale.",
+      "etichetta": "Quello con due nomi"
+    },
+    {
+      "libro": "l-uomo-di-neve",
+      "testo": "Snømannen, in norvegese, è il pupazzo di neve. Quello che si fa in giardino.",
+      "etichetta": "Il più innocente"
+    },
+    {
+      "libro": "il-socio",
+      "testo": "In originale è The Firm, lo studio legale. L'italiano sposta lo sguardo su chi ci lavora.",
+      "etichetta": "Il più personale"
+    },
+    {
+      "titolo": "Meglio l'originale o la traduzione?",
+      "testo": "Scegli un titolo e difendilo nei commenti."
+    }
+  ]
+}

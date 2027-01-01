@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-14",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Il Bletterbach esiste. È una gola dell'Alto Adige, vicino ad Aldino, lunga otto chilometri. Si visita nella bella stagione, d'inverno è chiusa, e nelle rocce ci sono impronte di rettili preistorici.\n\nLuca D'Andrea ci ha ambientato La sostanza del male. I delitti li ha inventati lui.\n\nTi piace visitare i luoghi dei libri che leggi?\n\n#thriller #libri #leggere #bookstagramitalia #lucadandrea #altoadige #thrilleritaliano",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "titolo": "Questo posto esiste davvero",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Si chiama Bletterbach",
+      "testo": "Una gola lunga otto chilometri, in Alto Adige.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Nel romanzo, qui muoiono tre ragazzi",
+      "testo": "È il 1985. C'è una tempesta. Le indagini non portano a niente.",
+      "secondi": 4.5
+    },
+    {
+      "libro": "la-sostanza-del-male",
+      "testo": "Anni dopo, uno sceneggiatore americano comincia a fare domande.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Ci andresti dopo averlo letto?",
+      "testo": "Dimmelo nei commenti.",
+      "secondi": 3.5
+    }
+  ]
+}

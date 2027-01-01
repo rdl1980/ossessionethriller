@@ -1,0 +1,44 @@
+{
+  "data": "2027-01-11",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Stieg Larsson non ha mai visto un suo romanzo in libreria.\n\nAveva consegnato tre manoscritti. È morto nel novembre 2004, a cinquant'anni, prima che uscisse il primo.\n\nHai letto tutta la trilogia o ti sei fermato al primo?\n\n#thriller #libri #leggere #bookstagramitalia #stieglarsson #millennium #nordicnoir",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "etichetta": "Dietro il libro",
+      "titolo": "Non ha mai visto un suo romanzo in libreria",
+      "testo": "La storia di Stieg Larsson, in quattro passaggi."
+    },
+    {
+      "etichetta": "Uno",
+      "titolo": "Di mestiere faceva il giornalista",
+      "testo": "Dirigeva Expo, una rivista svedese che indagava sull'estrema destra."
+    },
+    {
+      "etichetta": "Due",
+      "titolo": "Consegna tre romanzi",
+      "testo": "Sono i primi tre Millennium. L'editore svedese li accetta."
+    },
+    {
+      "etichetta": "Tre",
+      "titolo": "Muore prima dell'uscita",
+      "testo": "È il 9 novembre 2004. Un infarto, a cinquant'anni."
+    },
+    {
+      "etichetta": "Quattro",
+      "titolo": "Il primo esce nel 2005",
+      "testo": "La trilogia venderà decine di milioni di copie nel mondo. Lui non lo saprà mai."
+    },
+    {
+      "libro": "uomini-che-odiano-le-donne",
+      "testo": "Si comincia da qui: un giornalista, una hacker e una ragazza scomparsa.",
+      "etichetta": "Il primo della serie"
+    },
+    {
+      "titolo": "Trilogia intera o solo il primo?",
+      "testo": "Dimmi dove ti sei fermato, nei commenti."
+    }
+  ]
+}

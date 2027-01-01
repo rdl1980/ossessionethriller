@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-08",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Dal finestrino le vite degli altri sembrano sempre in ordine.\n\nRachel guarda ogni giorno la stessa coppia, le inventa due nomi, se la racconta come le fa comodo. Poi la donna scompare.\n\nLa ragazza del treno di Paula Hawkins è uscito nel 2015 e ha tre voci narranti. Di quale ti fideresti?\n\n#thriller #libri #leggere #bookstagramitalia #paulahawkins #laragazzadeltreno",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "titolo": "Ogni giorno guarda la stessa casa dal treno",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Ci vive una coppia",
+      "testo": "Rachel non li conosce. Ha inventato i loro nomi: Jess e Jason.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Poi la donna scompare",
+      "testo": "E di quella notte Rachel ha un vuoto di memoria.",
+      "secondi": 4
+    },
+    {
+      "libro": "la-ragazza-del-treno",
+      "testo": "Vuole sapere cosa è successo. Anche a lei.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Ti fideresti di una testimone così?",
+      "testo": "Rispondi nei commenti.",
+      "secondi": 3.5
+    }
+  ]
+}

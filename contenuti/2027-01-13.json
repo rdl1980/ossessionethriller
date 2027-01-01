@@ -1,0 +1,39 @@
+{
+  "data": "2027-01-13",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Nessuno di loro supererebbe un colloquio di lavoro.\n\nEppure, davanti a un caso, sono quelli che non mollano. Quattro persone che indagano, ognuna con il suo guaio.\n\nA chi affideresti il tuo caso?\n\n#thriller #libri #leggere #bookstagramitalia #harryhole #lisbethsalander #lojacono",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "etichetta": "Scegli chi indaga",
+      "titolo": "A chi affideresti il tuo caso?",
+      "testo": "Quattro che indagano. Nessuno è a posto."
+    },
+    {
+      "libro": "l-uomo-di-neve",
+      "testo": "Polizia di Oslo. Fiuto enorme, e un rapporto pessimo con l'alcol.",
+      "etichetta": "Harry Hole"
+    },
+    {
+      "libro": "uomini-che-odiano-le-donne",
+      "testo": "Hacker, memoria fotografica, poca voglia di parlare. Di te saprebbe già tutto.",
+      "etichetta": "Lisbeth Salander"
+    },
+    {
+      "libro": "il-metodo-del-coccodrillo",
+      "testo": "Un pentito lo accusa, da Agrigento lo spediscono a Napoli. I colleghi non si fidano. Lui osserva.",
+      "etichetta": "Giuseppe Lojacono"
+    },
+    {
+      "libro": "la-ragazza-del-treno",
+      "testo": "Non è una poliziotta. Beve, dimentica, si intromette. Ma non molla.",
+      "etichetta": "Rachel Watson"
+    },
+    {
+      "titolo": "Chi chiami per primo?",
+      "testo": "Un nome solo, nei commenti."
+    }
+  ]
+}
