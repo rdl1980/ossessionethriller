@@ -1,0 +1,39 @@
+{
+  "data": "2027-02-18",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Hai comprato un thriller e poi hai scoperto che era il settimo di una serie. Succede.\n\nQui ce ne sono quattro, con il posto che occupano nella loro serie.\n\nTu leggi in ordine o parti da dove capita?\n\n#thriller #libri #leggere #bookstagramitalia #serie #ordinedilettura",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "etichetta": "Ordine di lettura",
+      "titolo": "Sei sicuro che sia il primo?",
+      "testo": "Quattro thriller e il loro posto nella serie."
+    },
+    {
+      "libro": "l-uomo-di-neve",
+      "testo": "Harry Hole comincia con Il pipistrello, del 1997. È ambientato in Australia.",
+      "etichetta": "È il settimo"
+    },
+    {
+      "libro": "almost-blue",
+      "testo": "Grazia Negro c'era già in Lupo mannaro, del 1994.",
+      "etichetta": "È il secondo"
+    },
+    {
+      "libro": "il-silenzio-degli-innocenti",
+      "testo": "Prima c'è Red Dragon, del 1981, in italiano Il delitto della terza luna. Lecter compare lì.",
+      "etichetta": "È il secondo"
+    },
+    {
+      "libro": "il-metodo-del-coccodrillo",
+      "testo": "Lojacono nasce qui, nel 2012. I Bastardi di Pizzofalcone arrivano dopo.",
+      "etichetta": "È il primo"
+    },
+    {
+      "titolo": "In ordine o a caso?",
+      "testo": "Come leggi le serie? Scrivilo nei commenti."
+    }
+  ]
+}

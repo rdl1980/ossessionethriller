@@ -1,0 +1,34 @@
+{
+  "data": "2027-02-17",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Gli uccelli di Hitchcock lo conoscono tutti. Il racconto da cui viene, molto meno.\n\nLo ha scritto Daphne du Maurier, la stessa di Rebecca la prima moglie. È del 1952 e si svolge in Cornovaglia. Hitchcock ha spostato tutto in California.\n\nLo sapevi che il racconto era di Daphne du Maurier?\n\n#thriller #libri #leggere #bookstagramitalia #daphnedumaurier #hitchcock",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "titolo": "Gli uccelli di Hitchcock. L'idea era di una scrittrice.",
+      "secondi": 4
+    },
+    {
+      "titolo": "È un racconto del 1952",
+      "testo": "Un uomo, la sua famiglia e gli uccelli che attaccano. Siamo in Cornovaglia.",
+      "secondi": 4.5
+    },
+    {
+      "titolo": "Hitchcock lo porta in California",
+      "testo": "Cambia i personaggi e la storia. Il film esce nel 1963.",
+      "secondi": 4
+    },
+    {
+      "libro": "rebecca-la-prima-moglie",
+      "testo": "La scrittrice è la stessa di Rebecca.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Lo sapevi?",
+      "testo": "Sì o no, nei commenti.",
+      "secondi": 3
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "data": "2027-02-13",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Nola aveva quindici anni quando è scomparsa, nell'estate del 1975. La ritrovano nel 2008, nel giardino di uno scrittore famoso.\n\nLa verità sul caso Harry Quebert di Joël Dicker comincia da qui. A indagare è un altro scrittore, che di Harry è stato allievo.\n\nTu crederesti a un amico accusato di omicidio?\n\n#thriller #libri #leggere #bookstagramitalia #joeldicker #harryquebert",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "titolo": "Scavano nel suo giardino. Trovano una ragazza.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Si chiamava Nola",
+      "testo": "Aveva quindici anni. Era sparita nel 1975.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Accanto a lei c'è un manoscritto",
+      "testo": "È il romanzo che ha reso famoso il padrone di casa.",
+      "secondi": 4
+    },
+    {
+      "libro": "la-verita-sul-caso-harry-quebert",
+      "testo": "Lui dice di essere innocente. Un suo ex allievo gli crede.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Tu gli crederesti?",
+      "testo": "Sì o no, nei commenti. Senza spoiler.",
+      "secondi": 3.5
+    }
+  ]
+}

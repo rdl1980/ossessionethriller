@@ -1,0 +1,44 @@
+{
+  "data": "2027-02-14",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Il 14 febbraio 1929, a Chicago, sette uomini vengono uccisi in un garage. È il massacro di San Valentino.\n\nIl sospettato numero uno era Al Capone. Quel giorno si trovava in Florida.\n\nSono passati quasi cento anni e nessuno è mai stato processato. Secondo te oggi lo risolverebbero?\n\n#thriller #libri #leggere #bookstagramitalia #truecrime #sanvalentino",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "etichetta": "Storia vera",
+      "titolo": "La strage di San Valentino",
+      "testo": "Chicago, 14 febbraio 1929."
+    },
+    {
+      "etichetta": "La mattina",
+      "titolo": "Sette uomini in un garage",
+      "testo": "Siamo in North Clark Street. Quasi tutti lavorano per la banda di Bugs Moran."
+    },
+    {
+      "etichetta": "L'arrivo",
+      "titolo": "Entra la polizia. O così sembra.",
+      "testo": "Alcuni indossano la divisa. Poi sparano."
+    },
+    {
+      "etichetta": "Il bersaglio",
+      "titolo": "Moran non c'era",
+      "testo": "È in ritardo di qualche minuto. Si salva per questo."
+    },
+    {
+      "etichetta": "Il sospettato",
+      "titolo": "Al Capone era in Florida",
+      "testo": "Molti pensano a lui. Per la strage non verrà mai incriminato."
+    },
+    {
+      "etichetta": "Il finale",
+      "titolo": "Non c'è",
+      "testo": "Nessuno è mai stato processato. Il caso è ancora senza colpevoli."
+    },
+    {
+      "titolo": "Oggi lo risolverebbero?",
+      "testo": "Sì o no, e perché. Nei commenti."
+    }
+  ]
+}

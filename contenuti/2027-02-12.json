@@ -1,0 +1,44 @@
+{
+  "data": "2027-02-12",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Patricia Highsmith amava le lumache. Ne allevava a centinaia e si racconta che una volta se ne portò un centinaio a una festa, in borsa, con un cespo di lattuga.\n\nÈ la stessa donna che ha inventato Tom Ripley.\n\nQual è la cosa più strana che hai portato a una festa?\n\n#thriller #libri #leggere #bookstagramitalia #patriciahighsmith #ripley",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "etichetta": "Dietro il libro",
+      "titolo": "È andata a una festa con cento lumache in borsa",
+      "testo": "Chi era la donna che ha inventato Tom Ripley."
+    },
+    {
+      "etichetta": "Uno",
+      "titolo": "Le lumache erano sue",
+      "testo": "Ne allevava circa trecento nella sua casa in Inghilterra. In borsa, per loro, c'era anche la lattuga."
+    },
+    {
+      "etichetta": "Due",
+      "titolo": "Al primo romanzo arriva Hitchcock",
+      "testo": "Sconosciuti in treno esce nel 1950. L'anno dopo è già un film."
+    },
+    {
+      "etichetta": "Tre",
+      "titolo": "Il secondo lo firma con un altro nome",
+      "testo": "Una storia d'amore tra due donne, nel 1952. In copertina c'è scritto Claire Morgan."
+    },
+    {
+      "etichetta": "Quattro",
+      "titolo": "Ci mette il suo nome decenni dopo",
+      "testo": "Il libro torna in libreria come Carol. Nel 2015 diventa un film."
+    },
+    {
+      "libro": "il-talento-di-mr-ripley",
+      "testo": "Esce nel 1955, tre anni dopo il libro firmato Claire Morgan.",
+      "etichetta": "Patricia Highsmith"
+    },
+    {
+      "titolo": "La cosa più strana che hai portato a una festa?",
+      "testo": "Scrivila nei commenti. Le lumache sono già prese."
+    }
+  ]
+}

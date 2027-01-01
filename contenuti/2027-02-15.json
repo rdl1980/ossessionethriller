@@ -1,0 +1,34 @@
+{
+  "data": "2027-02-15",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Gillian Flynn scriveva di televisione per Entertainment Weekly. Alla fine del 2008 la rivista taglia il personale e lei perde il posto.\n\nNel 2012 esce L'amore bugiardo.\n\nTi è mai capitata una brutta notizia che poi si è rivelata una fortuna?\n\n#thriller #libri #leggere #bookstagramitalia #gillianflynn #lamorebugiardo",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "titolo": "Ha perso il lavoro. Poi ha scritto questo.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Gillian Flynn scriveva di tv",
+      "testo": "Era la critica televisiva di una rivista americana.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Fine 2008: tagliano il personale",
+      "testo": "Ha già scritto due romanzi. Si concentra sul terzo.",
+      "secondi": 4.5
+    },
+    {
+      "libro": "l-amore-bugiardo",
+      "testo": "Esce nel 2012. Due anni dopo è al cinema.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Una brutta notizia finita bene?",
+      "testo": "Raccontala nei commenti.",
+      "secondi": 3.5
+    }
+  ]
+}

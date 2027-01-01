@@ -1,0 +1,39 @@
+{
+  "data": "2027-02-16",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Un verso di Yeats, una canzone di Elvis Costello, una filastrocca, un po' di latino.\n\nQuattro titoli che conosci e quello che c'è dietro. Nessuno spoiler sulla trama.\n\nQual è il titolo di thriller più bello che ti viene in mente?\n\n#thriller #libri #leggere #bookstagramitalia #titoli #curiositalibri",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "etichetta": "Presi in prestito",
+      "titolo": "Da dove viene il titolo?",
+      "testo": "Quattro thriller e quello che c'era prima."
+    },
+    {
+      "libro": "non-e-un-paese-per-vecchi",
+      "testo": "È nel primo verso di Sailing to Byzantium, di William Butler Yeats.",
+      "etichetta": "Da una poesia"
+    },
+    {
+      "libro": "almost-blue",
+      "testo": "La canzone è di Elvis Costello, del 1982. L'ha incisa anche Chet Baker.",
+      "etichetta": "Da una canzone"
+    },
+    {
+      "libro": "dieci-piccoli-indiani",
+      "testo": "La filastrocca esisteva già nell'Ottocento. Christie la usa per contare i morti.",
+      "etichetta": "Da una filastrocca"
+    },
+    {
+      "libro": "il-nome-della-rosa",
+      "testo": "Il romanzo si chiude con un verso sulla rosa. Eco però diceva che l'idea gli venne quasi per caso.",
+      "etichetta": "Un verso latino"
+    },
+    {
+      "titolo": "Il titolo più bello di sempre?",
+      "testo": "Uno solo, nei commenti."
+    }
+  ]
+}
