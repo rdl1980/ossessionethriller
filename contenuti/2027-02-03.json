@@ -1,0 +1,34 @@
+{
+  "data": "2027-02-03",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Una donna spaventata è ricoverata in clinica. Dice che l'Uomo Nero la sta cercando. Poi scompare, e nessuno ricorda di averla vista uscire.\n\nLa psichiatra è il primo romanzo di Wulf Dorn, che in una clinica psichiatrica ci ha lavorato per vent'anni.\n\nAl posto della dottoressa, tu la cercheresti?\n\n#thriller #libri #leggere #bookstagramitalia #wulfdorn #lapsichiatra",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "titolo": "La sua paziente è sparita. Nessuno l'ha vista uscire.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Era terrorizzata",
+      "testo": "Diceva che l'Uomo Nero la stava cercando.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Ellen Roth è la sua psichiatra",
+      "testo": "Decide di trovarla. E diventa un bersaglio anche lei.",
+      "secondi": 4
+    },
+    {
+      "libro": "la-psichiatra",
+      "testo": "L'autore ha lavorato vent'anni in una clinica psichiatrica.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Tu la cercheresti?",
+      "testo": "Sì o no, nei commenti.",
+      "secondi": 3
+    }
+  ]
+}

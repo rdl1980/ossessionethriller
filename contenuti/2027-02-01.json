@@ -1,0 +1,34 @@
+{
+  "data": "2027-02-01",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Montecarlo, una trasmissione radio di notte. Chiama un uomo con la voce alterata e dice di essere un assassino.\n\nTutti pensano a uno scherzo.\n\nIo uccido di Giorgio Faletti è del 2002. Te lo ricordi ancora?\n\n#thriller #libri #leggere #bookstagramitalia #giorgiofaletti #iouccido",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "titolo": "Un assassino telefona in radio. È in diretta.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Montecarlo. Una trasmissione di notte.",
+      "testo": "La voce è alterata. Sembra uno scherzo.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Poi si sente una musica",
+      "testo": "È un indizio sulla prossima vittima.",
+      "secondi": 4
+    },
+    {
+      "libro": "io-uccido",
+      "testo": "La sua firma è il titolo del libro.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Te lo ricordi ancora?",
+      "testo": "Scrivi nei commenti quando l'hai letto.",
+      "secondi": 3.5
+    }
+  ]
+}

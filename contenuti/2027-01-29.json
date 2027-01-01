@@ -1,0 +1,39 @@
+{
+  "data": "2027-01-29",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Tom Ripley nasce in un romanzo del 1955. Da allora ha cambiato faccia parecchie volte.\n\nPatricia Highsmith gli ha dedicato cinque libri. Il cinema e la televisione continuano a tornare da lui.\n\nQual è il tuo Ripley?\n\n#thriller #libri #leggere #bookstagramitalia #patriciahighsmith #tomripley",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "etichetta": "Dal libro allo schermo",
+      "titolo": "Un solo Ripley, tante facce",
+      "testo": "Tre attori che lo hanno interpretato, dal 1960 al 2024."
+    },
+    {
+      "libro": "il-talento-di-mr-ripley",
+      "testo": "Esce nel 1955. È il primo di cinque romanzi con lui.",
+      "etichetta": "Patricia Highsmith"
+    },
+    {
+      "etichetta": "Francia",
+      "titolo": "Alain Delon",
+      "testo": "Delitto in pieno sole, 1960. Il primo Ripley del cinema."
+    },
+    {
+      "etichetta": "Hollywood",
+      "titolo": "Matt Damon",
+      "testo": "Il talento di Mr. Ripley, 1999. Accanto a lui Jude Law e Gwyneth Paltrow."
+    },
+    {
+      "etichetta": "Netflix",
+      "titolo": "Andrew Scott",
+      "testo": "Ripley, 2024. Una serie in otto puntate, in bianco e nero."
+    },
+    {
+      "titolo": "Qual è il tuo Ripley?",
+      "testo": "Delon, Damon, Scott o quello che ti sei immaginato leggendo. Nei commenti."
+    }
+  ]
+}

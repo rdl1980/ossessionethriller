@@ -1,0 +1,39 @@
+{
+  "data": "2027-02-04",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Quattro storie in cui il passato torna a galla. Di solito non è una buona notizia.\n\nUna ragazza scomparsa, un massacro in montagna, una tomba profanata.\n\nQuale caso riapriresti per primo?\n\n#thriller #libri #leggere #bookstagramitalia #coldcase #gialli",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "etichetta": "Casi freddi",
+      "titolo": "Era meglio lasciarli chiusi",
+      "testo": "Quattro thriller con un passato che non passa."
+    },
+    {
+      "libro": "la-verita-sul-caso-harry-quebert",
+      "testo": "Nola scompare nel 1975. La ritrovano trentatré anni dopo, in un giardino.",
+      "etichetta": "33 anni dopo"
+    },
+    {
+      "libro": "uomini-che-odiano-le-donne",
+      "testo": "Harriet Vanger sparisce nel 1966. Il prozio Henrik non ha mai smesso di cercarla.",
+      "etichetta": "Quasi 40 anni dopo"
+    },
+    {
+      "libro": "la-sostanza-del-male",
+      "testo": "Bletterbach, 1985: un massacro senza colpevole. Trent'anni dopo Salinger non riesce a pensare ad altro.",
+      "etichetta": "30 anni dopo"
+    },
+    {
+      "libro": "i-fiumi-di-porpora",
+      "testo": "Qualcuno profana la tomba di un bambino. Il poliziotto che indaga non si accontenta.",
+      "etichetta": "Una vecchia tomba"
+    },
+    {
+      "titolo": "Quale caso riapriresti per primo?",
+      "testo": "Nola, Harriet, il Bletterbach o la tomba. Nei commenti."
+    }
+  ]
+}

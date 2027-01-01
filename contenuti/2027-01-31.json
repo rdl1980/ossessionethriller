@@ -1,0 +1,39 @@
+{
+  "data": "2027-01-31",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Risolvere un caso è già difficile. Loro hanno un problema in più.\n\nChi non vede, chi non si alza, chi dimentica, chi finisce accusato.\n\nChi di loro vorresti dalla tua parte?\n\n#thriller #libri #leggere #bookstagramitalia #investigatori #gialli",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "etichetta": "In salita",
+      "titolo": "Quattro thriller, quattro problemi in più",
+      "testo": "Risolvere il caso era già difficile."
+    },
+    {
+      "libro": "almost-blue",
+      "testo": "Simone è cieco. È l'unico che può riconoscere la voce dell'assassino.",
+      "etichetta": "Non vede"
+    },
+    {
+      "libro": "il-collezionista-di-ossa",
+      "testo": "Lincoln Rhyme lavora da un letto. Sulla scena del crimine va un'altra persona.",
+      "etichetta": "Non si alza"
+    },
+    {
+      "libro": "fiori-sopra-l-inferno",
+      "testo": "Teresa Battaglia si è sempre fidata della sua testa. Adesso comincia a tradirla.",
+      "etichetta": "Dimentica"
+    },
+    {
+      "libro": "presunto-innocente",
+      "testo": "Rusty Sabich indaga su un omicidio. Poi l'accusato diventa lui.",
+      "etichetta": "È sotto accusa"
+    },
+    {
+      "titolo": "Chi vorresti dalla tua parte?",
+      "testo": "Simone, Rhyme, Teresa o Rusty. Scegli nei commenti."
+    }
+  ]
+}

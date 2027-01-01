@@ -1,0 +1,44 @@
+{
+  "data": "2027-02-02",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Il nome della rosa fa paura per la mole e per il latino. Sotto però c'è un giallo, con i morti e con un investigatore.\n\nQuattro cose da sapere prima di aprirlo, senza dirti chi è stato.\n\nL'hai finito o ti sei fermato alle prime cento pagine?\n\n#thriller #libri #leggere #bookstagramitalia #umbertoeco #ilnomedellarosa",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "etichetta": "Senza spoiler",
+      "titolo": "Il nome della rosa è un giallo",
+      "testo": "Quattro cose da sapere prima di aprirlo."
+    },
+    {
+      "etichetta": "Uno",
+      "titolo": "I morti ci sono",
+      "testo": "Un'abbazia, fine novembre 1327. Un monaco è già morto. In sette giorni ne moriranno altri."
+    },
+    {
+      "etichetta": "Due",
+      "titolo": "L'investigatore viene da Baskerville",
+      "testo": "Guglielmo da Baskerville. Il nome è un omaggio a Sherlock Holmes."
+    },
+    {
+      "etichetta": "Tre",
+      "titolo": "All'inizio aveva un altro titolo",
+      "testo": "Il titolo di lavoro era L'abbazia del delitto. Eco lo ha scartato."
+    },
+    {
+      "etichetta": "Quattro",
+      "titolo": "Al cinema Guglielmo è Sean Connery",
+      "testo": "Il film è del 1986. Il novizio Adso è Christian Slater."
+    },
+    {
+      "libro": "il-nome-della-rosa",
+      "testo": "Le prime cento pagine sono una salita. Eco le ha volute così.",
+      "etichetta": "Umberto Eco"
+    },
+    {
+      "titolo": "L'hai finito?",
+      "testo": "Sì, no, mi sono fermato alla biblioteca. Nei commenti."
+    }
+  ]
+}

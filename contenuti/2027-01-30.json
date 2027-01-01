@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-30",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Teresa Battaglia è sulla sessantina, ha una squadra da guidare e qualcosa che ai colleghi non dice.\n\nFiori sopra l'inferno di Ilaria Tuti è il primo romanzo della serie. In televisione Teresa ha il volto di Elena Sofia Ricci.\n\nL'hai conosciuta in libreria o in tv?\n\n#thriller #libri #leggere #bookstagramitalia #ilariatuti #teresabattaglia",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "titolo": "Dà la caccia a un assassino. E comincia a dimenticare.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Un paese tra i boschi del Friuli",
+      "testo": "Un uomo viene trovato morto. Non sarà l'unica vittima.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Teresa Battaglia capisce gli assassini",
+      "testo": "È il suo mestiere. Ma la memoria la sta tradendo.",
+      "secondi": 4
+    },
+    {
+      "libro": "fiori-sopra-l-inferno",
+      "testo": "Ai colleghi non lo dice.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Libro o serie tv?",
+      "testo": "Dove hai conosciuto Teresa? Scrivilo nei commenti.",
+      "secondi": 3.5
+    }
+  ]
+}
