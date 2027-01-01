@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-20",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "A Napoli qualcuno uccide, e i giornali gli trovano subito un nome: il Coccodrillo.\n\nIl metodo del coccodrillo di Maurizio de Giovanni è il romanzo in cui compare per la prima volta l'ispettore Lojacono, prima dei Bastardi di Pizzofalcone.\n\nHai cominciato da qui o dalla serie?\n\n#thriller #libri #leggere #bookstagramitalia #mauriziodegiovanni #lojacono #napoli",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "titolo": "Uccide. E sembra che pianga.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "I giornali lo chiamano il Coccodrillo",
+      "testo": "Aspetta la preda. Colpisce al momento giusto.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Tre ragazzi uccisi a Napoli",
+      "testo": "Delitti senza un legame apparente.",
+      "secondi": 4
+    },
+    {
+      "libro": "il-metodo-del-coccodrillo",
+      "testo": "Un ispettore mandato via dalla Sicilia cerca il filo.",
+      "secondi": 4
+    },
+    {
+      "titolo": "L'hai letto prima della serie?",
+      "testo": "Dimmi da dove hai cominciato.",
+      "secondi": 3.5
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "data": "2027-01-19",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Truman Capote sosteneva di aver fatto le interviste per A sangue freddo senza registratore e senza appunti davanti agli intervistati.\n\nIl libro ha cambiato il modo di raccontare la cronaca. E la discussione su quanto sia fedele ai fatti non è mai finita.\n\nIn un libro così, un dettaglio inventato lo perdoni?\n\n#thriller #libri #leggere #bookstagramitalia #trumancapote #asanguefreddo #truecrime",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "etichetta": "Dietro il libro",
+      "titolo": "Diceva di tenere tutto a mente",
+      "testo": "Come Truman Capote ha scritto A sangue freddo."
+    },
+    {
+      "etichetta": "Uno",
+      "titolo": "Niente registratore",
+      "testo": "Capote raccontava di non prendere appunti durante le interviste. Scriveva dopo."
+    },
+    {
+      "etichetta": "Due",
+      "titolo": "Prima esce a puntate",
+      "testo": "Quattro parti sul New Yorker, nel 1965. Il libro arriva all'inizio del 1966."
+    },
+    {
+      "etichetta": "Tre",
+      "titolo": "Gli dà un'etichetta",
+      "testo": "Lo chiama nonfiction novel: fatti veri, tecniche da romanzo."
+    },
+    {
+      "etichetta": "Quattro",
+      "titolo": "Qualcuno controlla",
+      "testo": "Nel tempo sono emerse differenze tra il libro e i fatti. Se ne discute ancora."
+    },
+    {
+      "libro": "a-sangue-freddo",
+      "testo": "Leggilo sapendo questo. Fa un altro effetto.",
+      "etichetta": "Il libro"
+    },
+    {
+      "titolo": "Un dettaglio inventato lo perdoni?",
+      "testo": "Sì o no, e perché. Nei commenti."
+    }
+  ]
+}

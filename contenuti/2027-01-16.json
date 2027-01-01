@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-16",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Certi sogni si dimenticano al risveglio. Stephen King questo se l'è scritto su un tovagliolo.\n\nEra in volo verso Londra. Da quel sogno è nato Misery, uscito nel 1987.\n\nTu i sogni brutti li racconti o li tieni per te?\n\n#thriller #libri #leggere #bookstagramitalia #stephenking #misery #comenasceunlibro",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "titolo": "Questo libro è nato da un incubo in aereo",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Stephen King dorme sul volo per Londra",
+      "testo": "Sogna uno scrittore prigioniero di una donna che lo adora.",
+      "secondi": 4.5
+    },
+    {
+      "titolo": "Si sveglia e scrive su un tovagliolo",
+      "testo": "In albergo continua, alla scrivania che era stata di Kipling.",
+      "secondi": 4.5
+    },
+    {
+      "libro": "misery",
+      "testo": "Il romanzo esce nel 1987.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Il tuo incubo sarebbe un buon libro?",
+      "testo": "Raccontalo nei commenti.",
+      "secondi": 3.5
+    }
+  ]
+}

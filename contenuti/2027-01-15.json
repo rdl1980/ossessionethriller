@@ -1,0 +1,44 @@
+{
+  "data": "2027-01-15",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Cinque romanzi, cinque indirizzi da cancellare dal navigatore.\n\nC'è la montagna, c'è il lago, c'è perfino l'isola privata. Manca solo la voglia di disfare le valigie.\n\nIn quale di questi posti non dormiresti nemmeno una notte?\n\n#thriller #libri #leggere #bookstagramitalia #luoghideilibri #librisulcomodino",
+  "slide": [
+    {
+      "personaggio": "mr-thriller",
+      "etichetta": "Guida turistica al contrario",
+      "titolo": "Cinque posti dove non fare le vacanze",
+      "testo": "Almeno non con questi padroni di casa."
+    },
+    {
+      "libro": "misery",
+      "testo": "Casa isolata, neve fuori, padrona di casa molto premurosa. Troppo.",
+      "etichetta": "Montagne del Colorado"
+    },
+    {
+      "libro": "l-amore-bugiardo",
+      "testo": "Cittadina sul Mississippi. Tutti si conoscono, e tutti hanno un'opinione su tuo marito.",
+      "etichetta": "North Carthage, Missouri"
+    },
+    {
+      "libro": "uomini-che-odiano-le-donne",
+      "testo": "Isola di famiglia, parenti che non si parlano, un solo ponte per andarsene.",
+      "etichetta": "Hedeby, Svezia"
+    },
+    {
+      "libro": "io-sono-l-abisso",
+      "testo": "Panorama splendido. Attento a quello che butti nella spazzatura.",
+      "etichetta": "Lago di Como"
+    },
+    {
+      "libro": "il-socio",
+      "testo": "Ufficio elegante, colleghi gentilissimi. Dimettersi è complicato.",
+      "etichetta": "Memphis, Tennessee"
+    },
+    {
+      "titolo": "Dove non dormiresti mai?",
+      "testo": "Scegli un posto solo, nei commenti."
+    }
+  ]
+}

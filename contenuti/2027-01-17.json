@@ -1,0 +1,39 @@
+{
+  "data": "2027-01-17",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Dal libro al film qualcosa si perde, qualcosa cambia città e qualcosa finisce in un altro modo.\n\nQuattro casi, nessun finale svelato.\n\nQual è il film che ti ha fatto arrabbiare di più dopo aver letto il libro?\n\n#thriller #libri #leggere #bookstagramitalia #dallibroalfilm #cinema",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "etichetta": "Dal libro al film",
+      "titolo": "Poi è arrivato il cinema",
+      "testo": "Che fine hanno fatto quattro thriller sullo schermo. Senza spoiler."
+    },
+    {
+      "libro": "la-ragazza-del-treno",
+      "testo": "Nel romanzo il treno va a Londra. Nel film del 2016, con Emily Blunt, siamo vicino a New York.",
+      "etichetta": "Ha cambiato città"
+    },
+    {
+      "libro": "il-socio",
+      "testo": "Chi ha visto solo il film del 1993 non conosce il finale di Grisham. È un altro.",
+      "etichetta": "Ha cambiato finale"
+    },
+    {
+      "libro": "uomini-che-odiano-le-donne",
+      "testo": "Prima il film svedese del 2009. Due anni dopo, quello di David Fincher.",
+      "etichetta": "Ne hanno fatti due"
+    },
+    {
+      "libro": "io-sono-l-abisso",
+      "testo": "Il regista è Donato Carrisi. Ha scritto il romanzo e nel 2022 l'ha portato al cinema.",
+      "etichetta": "Ha fatto tutto l'autore"
+    },
+    {
+      "titolo": "Quale film ti ha deluso di più?",
+      "testo": "Titolo e motivo, nei commenti."
+    }
+  ]
+}

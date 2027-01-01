@@ -1,0 +1,34 @@
+{
+  "data": "2027-01-18",
+  "tipo": "reel",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "L'uomo di neve arriva al cinema nel 2017, con Michael Fassbender e la regia di Tomas Alfredson.\n\nÈ stato il regista a raccontare che una parte della sceneggiatura, tra il 10 e il 15 per cento, non è mai stata girata.\n\nL'hai visto? Ti sei accorto che mancava qualcosa?\n\n#thriller #libri #leggere #bookstagramitalia #jonesbo #harryhole #cinema",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "titolo": "A questo film mancano dei pezzi",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "2017. Harry Hole arriva al cinema.",
+      "testo": "Il protagonista è Michael Fassbender.",
+      "secondi": 4
+    },
+    {
+      "titolo": "Al montaggio scoprono il problema",
+      "testo": "Una parte della sceneggiatura non è mai stata girata. Lo dice il regista.",
+      "secondi": 4.5
+    },
+    {
+      "libro": "l-uomo-di-neve",
+      "testo": "Nel libro, invece, c'è tutto.",
+      "secondi": 3.5
+    },
+    {
+      "titolo": "Hai visto il film?",
+      "testo": "Dimmi se ti è sembrato incompleto.",
+      "secondi": 3.5
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "data": "2027-01-21",
+  "tipo": "carosello",
+  "stato": "approvato",
+  "ia": true,
+  "caption": "Thomas Harris ha pubblicato il primo romanzo nel 1975 e il sesto nel 2019. In mezzo, Hannibal Lecter e lunghissimi silenzi.\n\nMeglio un autore che pubblica ogni anno o uno che si fa aspettare?\n\n#thriller #libri #leggere #bookstagramitalia #thomasharris #hanniballecter #scrittori",
+  "slide": [
+    {
+      "personaggio": "lady-thriller",
+      "etichetta": "Dietro il libro",
+      "titolo": "Sei romanzi in quarantaquattro anni",
+      "testo": "Chi è l'uomo che ha inventato Hannibal Lecter."
+    },
+    {
+      "etichetta": "Uno",
+      "titolo": "Comincia da giornalista",
+      "testo": "Lavora all'Associated Press di New York. L'idea del primo romanzo nasce lì."
+    },
+    {
+      "etichetta": "Due",
+      "titolo": "Il primo è senza Lecter",
+      "testo": "Black Sunday esce nel 1975. Al centro c'è il piano per un attentato al Super Bowl."
+    },
+    {
+      "etichetta": "Tre",
+      "titolo": "Poi quattro libri con Lecter",
+      "testo": "Dal 1981 al 2006. Tra il secondo e il terzo passano undici anni."
+    },
+    {
+      "etichetta": "Quattro",
+      "titolo": "Poi smette di pubblicare",
+      "testo": "Per tredici anni nessun romanzo. Torna nel 2019 con Cari Mora, e Lecter non c'è."
+    },
+    {
+      "libro": "il-silenzio-degli-innocenti",
+      "testo": "Se vuoi leggerne uno solo, scegli questo.",
+      "etichetta": "Il più famoso"
+    },
+    {
+      "titolo": "Un libro all'anno o uno ogni dieci?",
+      "testo": "Tu quale ritmo preferisci? Scrivilo nei commenti."
+    }
+  ]
+}
