@@ -27,5 +27,125 @@
   {"slug":"a-sangue-freddo","titolo":"A sangue freddo","autore":"Truman Capote","genere":"True Crime","voto":5.0,"data":"2026-04-28","cover":"assets/a sangue freddo.jpg","sintesi":"Il vero crimine raccontato con la potenza del romanzo. Irripetibile."},
   {"slug":"la-sostanza-del-male","titolo":"La sostanza del male","autore":"Luca D'Andrea","genere":"Techno","voto":4.0,"data":"2026-04-18","cover":"assets/la sostanza del male.jpg","sintesi":"Le Dolomiti, un massacro irrisolto, una forza oscura che non si spiega con la ragione."},
   {"slug":"shutter-island","titolo":"Shutter Island","autore":"Dennis Lehane","genere":"Psicologico","voto":4.5,"data":"2026-04-10","cover":"assets/shutter island.jpg","sintesi":"Un'isola, un manicomio criminale, una verità che non smette di cambiare forma."},
-  {"slug":"la-ragazza-del-treno","titolo":"La ragazza del treno","autore":"Paula Hawkins","genere":"Psicologico","voto":3.5,"data":"2026-03-25","cover":"assets/La ragazza del treno.jpg","sintesi":"Narratrice inaffidabile, suspense costruita bene. Non all'altezza dell'hype, ma si legge."}
+  {"slug":"la-ragazza-del-treno","titolo":"La ragazza del treno","autore":"Paula Hawkins","genere":"Psicologico","voto":3.5,"data":"2026-03-25","cover":"assets/La ragazza del treno.jpg","sintesi":"Narratrice inaffidabile, suspense costruita bene. Non all'altezza dell'hype, ma si legge."},
+  {
+    "slug": "dieci-piccoli-indiani",
+    "titolo": "Dieci piccoli indiani",
+    "autore": "Agatha Christie",
+    "genere": "Giallo",
+    "cover": "assets/dieci-piccoli-indiani.jpg",
+    "sintesi": "Dieci sconosciuti, un'isola deserta e una filastrocca che li conta uno a uno."
+  },
+  {
+    "slug": "rebecca-la-prima-moglie",
+    "titolo": "Rebecca la prima moglie",
+    "autore": "Daphne du Maurier",
+    "genere": "Psicologico",
+    "cover": "assets/rebecca-la-prima-moglie.jpg",
+    "sintesi": "Una giovane sposa arriva a Manderley e scopre che la prima moglie non se n'è mai andata davvero."
+  },
+  {
+    "slug": "il-talento-di-mr-ripley",
+    "titolo": "Il talento di Mr. Ripley",
+    "autore": "Patricia Highsmith",
+    "genere": "Psicologico",
+    "cover": "assets/il-talento-di-mr-ripley.jpg",
+    "sintesi": "Tom Ripley deve riportare a casa un ragazzo ricco. Preferirebbe prenderne il posto."
+  },
+  {
+    "slug": "il-suggeritore",
+    "titolo": "Il suggeritore",
+    "autore": "Donato Carrisi",
+    "genere": "Suspense",
+    "cover": "assets/Il suggeritore.jpg",
+    "sintesi": "Sei braccia sepolte in un bosco e una squadra che cerca le bambine scomparse."
+  },
+  {
+    "slug": "io-uccido",
+    "titolo": "Io uccido",
+    "autore": "Giorgio Faletti",
+    "genere": "Suspense",
+    "cover": "assets/io-uccido.jpg",
+    "sintesi": "Montecarlo: un assassino telefona in radio e lascia un indizio musicale sulla prossima vittima."
+  },
+  {
+    "slug": "almost-blue",
+    "titolo": "Almost Blue",
+    "autore": "Carlo Lucarelli",
+    "genere": "Giallo",
+    "cover": "assets/almost-blue.jpg",
+    "sintesi": "Bologna, un assassino che prende l'identità delle vittime e un ragazzo cieco che ne riconosce la voce."
+  },
+  {
+    "slug": "fiori-sopra-l-inferno",
+    "titolo": "Fiori sopra l'inferno",
+    "autore": "Ilaria Tuti",
+    "genere": "Giallo",
+    "cover": "assets/fiori-sopra-l-inferno.jpg",
+    "sintesi": "Tra i boschi del Friuli, il commissario Teresa Battaglia insegue un assassino mentre la memoria la tradisce."
+  },
+  {
+    "slug": "il-nome-della-rosa",
+    "titolo": "Il nome della rosa",
+    "autore": "Umberto Eco",
+    "genere": "Giallo",
+    "cover": "assets/il-nome-della-rosa.jpg",
+    "sintesi": "1327: sette giorni, un'abbazia e una biblioteca in cui non si può entrare."
+  },
+  {
+    "slug": "la-paziente-silenziosa",
+    "titolo": "La paziente silenziosa",
+    "autore": "Alex Michaelides",
+    "genere": "Psicologico",
+    "cover": "assets/la-paziente-silenziosa.jpg",
+    "sintesi": "Alicia spara al marito e smette di parlare. Uno psicoterapeuta vuole sapere perché."
+  },
+  {
+    "slug": "la-psichiatra",
+    "titolo": "La psichiatra",
+    "autore": "Wulf Dorn",
+    "genere": "Psicologico",
+    "cover": "assets/la-psichiatra.jpg",
+    "sintesi": "Una paziente terrorizzata dall'Uomo Nero scompare dalla clinica. La dottoressa Roth la cerca."
+  },
+  {
+    "slug": "la-verita-sul-caso-harry-quebert",
+    "titolo": "La verità sul caso Harry Quebert",
+    "autore": "Joël Dicker",
+    "genere": "Giallo",
+    "cover": "assets/la-verita-sul-caso-harry-quebert.jpg",
+    "sintesi": "Nel 1975 scompare una quindicenne. Trentatré anni dopo, uno scrittore indaga per scagionare il suo maestro."
+  },
+  {
+    "slug": "il-collezionista-di-ossa",
+    "titolo": "Il collezionista di ossa",
+    "autore": "Jeffery Deaver",
+    "genere": "Suspense",
+    "cover": "assets/il-collezionista-di-ossa.jpg",
+    "sintesi": "Lincoln Rhyme non può muoversi dal letto. Per fermare un serial killer gli serve Amelia Sachs."
+  },
+  {
+    "slug": "presunto-innocente",
+    "titolo": "Presunto innocente",
+    "autore": "Scott Turow",
+    "genere": "Legal",
+    "cover": "assets/presunto-innocente.jpg",
+    "sintesi": "Un viceprocuratore indaga sull'omicidio di una collega che era stata la sua amante. Poi tocca a lui difendersi."
+  },
+  {
+    "slug": "i-fiumi-di-porpora",
+    "titolo": "I fiumi di porpora",
+    "autore": "Jean-Christophe Grangé",
+    "genere": "Suspense",
+    "cover": "assets/i-fiumi-di-porpora.jpg",
+    "sintesi": "Un cadavere vicino a Grenoble, la tomba profanata di un bambino. Due poliziotti, un'indagine sola."
+  },
+  {
+    "slug": "non-e-un-paese-per-vecchi",
+    "titolo": "Non è un paese per vecchi",
+    "autore": "Cormac McCarthy",
+    "genere": "Suspense",
+    "cover": "assets/non-e-un-paese-per-vecchi.jpg",
+    "sintesi": "Texas: un uomo trova una borsa piena di soldi e scappa. Dietro di lui c'è Anton Chigurh."
+  }
 ]

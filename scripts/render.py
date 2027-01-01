@@ -4,7 +4,7 @@ Uso: python scripts/render.py            tutti quelli senza media
 import json, subprocess, sys
 from functools import lru_cache
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageStat
 
 ROOT = Path(__file__).resolve().parent.parent
 F = ROOT / "assets/fonts"
@@ -72,7 +72,9 @@ def fondo(s, w, h):
     if s.get("libro"):
         im = riempi(Image.open(ROOT / LIBRI[s["libro"]]["cover"]).convert("RGB"), w, h)
         im = ImageEnhance.Color(im.filter(ImageFilter.GaussianBlur(60))).enhance(.7)
-        return Image.blend(im, Image.new("RGB", (w, h), NERO), .74)
+        im = Image.blend(im, Image.new("RGB", (w, h), NERO), .74)
+        luce = ImageStat.Stat(im.convert("L")).mean[0]   # copertine chiare: sfondo più scuro, o il rosso non si legge
+        return ImageEnhance.Brightness(im).enhance(min(1, 30 / luce))
     im = Image.new("RGB", (w, h), NERO)
     luce = Image.new("L", (w, h), 0)
     ImageDraw.Draw(luce).ellipse((w * .35, -h * .25, w * 1.35, h * .4), fill=120)

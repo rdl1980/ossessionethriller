@@ -1,4 +1,5 @@
-"""Genera il sito da data/libri.json. Uso: python scripts/build.py"""
+"""Genera il sito da data/libri.json. Uso: python scripts/build.py
+I libri senza "voto" e "data" entrano nel catalogo come «Non ancora votato», in fondo, e mai in home."""
 import json, re
 from html import escape
 from pathlib import Path
@@ -24,15 +25,19 @@ def titolo(b):
     return f'<a href="{pagina(b)}">{t}</a>' if b.get("recensione") else t
 
 
+def voto(b):
+    return f"<strong>{b['voto']}</strong>/5" if "voto" in b else "Non ancora votato"
+
+
 def card(b):
-    return f'''      <article class="ot-rev-card ot-card" data-genre="{e(b['genere'])}" data-score="{b['voto']}" data-title="{e(b['titolo'])}" data-date="{b['data']}">
+    return f'''      <article class="ot-rev-card ot-card" data-genre="{e(b['genere'])}" data-score="{b.get('voto', '')}" data-title="{e(b['titolo'])}" data-date="{b.get('data', '')}">
         <img class="ot-rev-cover" src="{url(b['cover'])}" alt="Copertina di {e(b['titolo'])}" loading="lazy">
         <div>
           <div class="ot-rev-genre">{genere(b)}</div>
           <h2 class="ot-rev-title">{titolo(b)}</h2>
           <div class="ot-rev-author">{e(b['autore'])}</div>
           <p style="font-size: 14px; line-height: 1.55; color: var(--text-muted); margin: 0 0 12px;">{e(b['sintesi'])}</p>
-          <div class="ot-score"><strong>{b['voto']}</strong>/5</div>
+          <div class="ot-score">{voto(b)}</div>
         </div>
       </article>'''
 
@@ -97,19 +102,21 @@ def inserisci(file, nome, html):
 
 def main():
     libri = json.loads((ROOT / "data/libri.json").read_text(encoding="utf-8"))
-    libri.sort(key=lambda b: b["data"], reverse=True)
+    libri.sort(key=lambda b: b.get("data", ""), reverse=True)
     per_slug = {b["slug"]: b for b in libri}
     for b in libri:
         if not (ROOT / b["cover"]).exists():
             raise SystemExit(f"Copertina mancante: {b['cover']}")
     inserisci("recensioni.html", "catalogo", "\n\n".join(map(card, libri)))
-    inserisci("index.html", "ultime", "\n\n".join(map(card_home, libri[:3])))
+    inserisci("index.html", "ultime", "\n\n".join(map(card_home, [b for b in libri if "voto" in b][:3])))
     modello = (ROOT / "templates/recensione.html").read_text(encoding="utf-8")
     n = 0
     for b in libri:
         r = b.get("recensione")
         if not r:
             continue
+        if "voto" not in b or "data" not in b:
+            raise SystemExit(f"{b['slug']}: la recensione completa richiede voto e data")
         valori = {
             "titolo": e(b["titolo"]), "autore": e(b["autore"]), "genere": genere(b),
             "occhiello": e(r["occhiello"]), "data_it": data_it(b["data"]), "voto": b["voto"],
